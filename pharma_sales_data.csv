@@ -1,0 +1,1081 @@
+month,region,product_category,units_sold,unit_price_usd,revenue_usd,marketing_spend_usd,promotion_active,competitor_count
+2023-01,Asia Pacific,Allergy Relief,28744,10.72,308135.68,18919.59,No,6
+2023-01,Europe,Allergy Relief,30555,10.93,333966.15,11047.15,No,5
+2023-01,Latin America,Allergy Relief,16099,11.12,179020.88,5589.0,No,6
+2023-01,Middle East & Africa,Allergy Relief,11406,11.13,126948.78,3475.81,No,3
+2023-01,North America,Allergy Relief,38265,10.72,410200.8,31333.45,No,6
+2023-01,Asia Pacific,Antibiotics (Rx),25485,23.9,609091.5,20526.89,No,5
+2023-01,Europe,Antibiotics (Rx),29715,23.76,706028.4,17509.68,No,3
+2023-01,Latin America,Antibiotics (Rx),15559,24.22,376838.98,7322.11,No,4
+2023-01,Middle East & Africa,Antibiotics (Rx),10570,23.43,247655.1,6916.88,No,6
+2023-01,North America,Antibiotics (Rx),36730,23.69,870133.7,19290.09,No,3
+2023-01,Asia Pacific,Cardiovascular (Rx),26226,37.97,995801.22,42428.78,Yes,4
+2023-01,Europe,Cardiovascular (Rx),28835,38.42,1107840.7,23886.11,No,6
+2023-01,Latin America,Cardiovascular (Rx),13216,38.59,510005.44,8760.81,No,3
+2023-01,Middle East & Africa,Cardiovascular (Rx),11224,37.25,418094.0,10668.05,Yes,3
+2023-01,North America,Cardiovascular (Rx),35378,37.56,1328797.68,32229.7,No,6
+2023-01,Asia Pacific,Cold & Flu Relief,61444,8.38,514900.72,20401.64,No,3
+2023-01,Europe,Cold & Flu Relief,74503,8.25,614649.75,11573.11,No,3
+2023-01,Latin America,Cold & Flu Relief,37039,8.51,315201.89,10569.06,No,6
+2023-01,Middle East & Africa,Cold & Flu Relief,24566,8.61,211513.26,3764.86,No,6
+2023-01,North America,Cold & Flu Relief,89332,8.24,736095.68,31664.5,No,3
+2023-01,Asia Pacific,Diabetes Care,18195,44.97,818229.15,11337.6,No,4
+2023-01,Europe,Diabetes Care,18466,44.1,814350.6,15470.83,No,4
+2023-01,Latin America,Diabetes Care,10080,43.94,442915.2,7757.4,No,4
+2023-01,Middle East & Africa,Diabetes Care,8217,45.21,371490.57,8378.28,No,2
+2023-01,North America,Diabetes Care,19852,45.27,898700.04,29057.22,No,3
+2023-01,Asia Pacific,Pain Relief (OTC),54161,6.03,326590.83,23235.11,No,3
+2023-01,Europe,Pain Relief (OTC),59723,5.74,342810.02,14075.75,No,4
+2023-01,Latin America,Pain Relief (OTC),30262,5.95,180058.9,4409.81,No,5
+2023-01,Middle East & Africa,Pain Relief (OTC),21006,5.88,123515.28,7106.13,No,4
+2023-01,North America,Pain Relief (OTC),81471,5.9,480678.9,63418.23,Yes,4
+2023-02,Asia Pacific,Allergy Relief,36456,11.05,402838.8,15864.68,No,3
+2023-02,Europe,Allergy Relief,50075,11.42,571856.5,41149.77,Yes,3
+2023-02,Latin America,Allergy Relief,22132,10.47,231722.04,8672.39,No,5
+2023-02,Middle East & Africa,Allergy Relief,13139,11.12,146105.68,7131.34,No,3
+2023-02,North America,Allergy Relief,51330,10.95,562063.5,23563.61,No,2
+2023-02,Asia Pacific,Antibiotics (Rx),22812,23.68,540188.16,13441.47,No,5
+2023-02,Europe,Antibiotics (Rx),27063,24.1,652218.3,14057.16,No,3
+2023-02,Latin America,Antibiotics (Rx),15241,25.33,386054.53,12547.21,No,3
+2023-02,Middle East & Africa,Antibiotics (Rx),10203,24.45,249463.35,7267.18,No,5
+2023-02,North America,Antibiotics (Rx),31680,23.67,749865.6,16548.17,No,4
+2023-02,Asia Pacific,Cardiovascular (Rx),26680,37.7,1005836.0,19566.31,No,4
+2023-02,Europe,Cardiovascular (Rx),27820,36.02,1002076.4,19612.58,No,4
+2023-02,Latin America,Cardiovascular (Rx),15887,38.22,607201.14,19524.81,Yes,4
+2023-02,Middle East & Africa,Cardiovascular (Rx),10332,36.94,381664.08,7830.4,No,3
+2023-02,North America,Cardiovascular (Rx),34789,38.04,1323373.56,17973.17,No,5
+2023-02,Asia Pacific,Cold & Flu Relief,65735,8.03,527852.05,21128.89,No,3
+2023-02,Europe,Cold & Flu Relief,64364,8.66,557392.24,12257.55,No,5
+2023-02,Latin America,Cold & Flu Relief,42251,8.64,365048.64,32036.37,Yes,6
+2023-02,Middle East & Africa,Cold & Flu Relief,28809,8.48,244300.32,18858.87,Yes,5
+2023-02,North America,Cold & Flu Relief,109888,8.53,937344.64,56863.77,Yes,3
+2023-02,Asia Pacific,Diabetes Care,17493,46.27,809401.11,17791.09,No,5
+2023-02,Europe,Diabetes Care,21197,44.74,948353.78,15139.84,No,3
+2023-02,Latin America,Diabetes Care,9628,47.15,453960.2,9046.88,No,5
+2023-02,Middle East & Africa,Diabetes Care,7581,44.32,335989.92,9135.4,No,3
+2023-02,North America,Diabetes Care,24388,45.01,1097703.88,25028.09,No,2
+2023-02,Asia Pacific,Pain Relief (OTC),51029,5.84,298009.36,15640.25,No,3
+2023-02,Europe,Pain Relief (OTC),63610,6.0,381660.0,25130.18,No,6
+2023-02,Latin America,Pain Relief (OTC),28061,6.01,168646.61,6322.49,No,4
+2023-02,Middle East & Africa,Pain Relief (OTC),21668,5.97,129357.96,6176.1,No,6
+2023-02,North America,Pain Relief (OTC),74888,5.94,444834.72,31577.11,No,2
+2023-03,Asia Pacific,Allergy Relief,41559,11.01,457564.59,10675.11,No,6
+2023-03,Europe,Allergy Relief,47716,10.69,510084.04,10794.42,No,5
+2023-03,Latin America,Allergy Relief,25940,10.92,283264.8,9287.77,No,2
+2023-03,Middle East & Africa,Allergy Relief,17309,10.91,188841.19,4146.12,No,5
+2023-03,North America,Allergy Relief,53159,11.19,594849.21,18845.42,No,6
+2023-03,Asia Pacific,Antibiotics (Rx),22621,23.43,530010.03,13554.26,No,5
+2023-03,Europe,Antibiotics (Rx),24079,23.62,568745.98,25582.93,No,4
+2023-03,Latin America,Antibiotics (Rx),11511,23.26,267745.86,12504.29,No,5
+2023-03,Middle East & Africa,Antibiotics (Rx),8458,24.2,204683.6,4281.55,No,4
+2023-03,North America,Antibiotics (Rx),29703,24.41,725050.23,23420.3,No,2
+2023-03,Asia Pacific,Cardiovascular (Rx),23483,38.35,900573.05,19810.62,No,6
+2023-03,Europe,Cardiovascular (Rx),28189,38.36,1081330.04,20205.4,No,5
+2023-03,Latin America,Cardiovascular (Rx),14016,37.97,532187.52,7517.92,No,6
+2023-03,Middle East & Africa,Cardiovascular (Rx),10791,38.88,419554.08,7648.9,No,5
+2023-03,North America,Cardiovascular (Rx),36508,37.91,1384018.28,15352.59,No,3
+2023-03,Asia Pacific,Cold & Flu Relief,51055,8.45,431414.75,13337.22,No,3
+2023-03,Europe,Cold & Flu Relief,57196,8.84,505612.64,16086.7,No,5
+2023-03,Latin America,Cold & Flu Relief,28672,8.35,239411.2,8111.69,No,5
+2023-03,Middle East & Africa,Cold & Flu Relief,19492,8.47,165097.24,3643.62,No,3
+2023-03,North America,Cold & Flu Relief,74407,8.48,630971.36,45529.8,Yes,5
+2023-03,Asia Pacific,Diabetes Care,16409,45.19,741522.71,10182.1,No,2
+2023-03,Europe,Diabetes Care,20056,44.65,895500.4,20518.9,No,3
+2023-03,Latin America,Diabetes Care,10339,44.24,457397.36,4692.22,No,5
+2023-03,Middle East & Africa,Diabetes Care,7098,45.34,321823.32,4660.08,No,3
+2023-03,North America,Diabetes Care,23194,44.59,1034220.46,11417.53,No,6
+2023-03,Asia Pacific,Pain Relief (OTC),55902,6.1,341002.2,27728.44,Yes,2
+2023-03,Europe,Pain Relief (OTC),60323,6.06,365557.38,23401.55,No,6
+2023-03,Latin America,Pain Relief (OTC),29016,6.1,176997.6,7463.32,No,6
+2023-03,Middle East & Africa,Pain Relief (OTC),22458,6.19,139015.02,5484.99,No,5
+2023-03,North America,Pain Relief (OTC),70367,6.03,424313.01,32394.5,No,4
+2023-04,Asia Pacific,Allergy Relief,40618,11.02,447610.36,22754.33,No,2
+2023-04,Europe,Allergy Relief,60752,10.99,667664.48,55814.54,Yes,5
+2023-04,Latin America,Allergy Relief,26678,11.03,294258.34,9365.94,No,4
+2023-04,Middle East & Africa,Allergy Relief,15090,11.45,172780.5,3466.3,No,6
+2023-04,North America,Allergy Relief,62051,11.23,696832.73,25277.35,No,2
+2023-04,Asia Pacific,Antibiotics (Rx),18831,24.24,456463.44,12589.71,No,5
+2023-04,Europe,Antibiotics (Rx),23352,23.25,542934.0,9598.81,No,3
+2023-04,Latin America,Antibiotics (Rx),11208,23.02,258008.16,30026.84,Yes,4
+2023-04,Middle East & Africa,Antibiotics (Rx),7581,23.83,180655.23,5543.03,No,2
+2023-04,North America,Antibiotics (Rx),26414,23.57,622577.98,27745.04,No,4
+2023-04,Asia Pacific,Cardiovascular (Rx),26605,37.39,994760.95,44725.2,Yes,3
+2023-04,Europe,Cardiovascular (Rx),27382,37.82,1035587.24,25701.96,No,2
+2023-04,Latin America,Cardiovascular (Rx),14758,38.21,563903.18,4687.26,No,5
+2023-04,Middle East & Africa,Cardiovascular (Rx),11988,38.31,459260.28,12959.29,Yes,6
+2023-04,North America,Cardiovascular (Rx),40047,37.51,1502162.97,18066.35,No,6
+2023-04,Asia Pacific,Cold & Flu Relief,41842,8.7,364025.4,8955.58,No,4
+2023-04,Europe,Cold & Flu Relief,55307,8.87,490573.09,52469.48,Yes,3
+2023-04,Latin America,Cold & Flu Relief,22661,8.47,191938.67,10966.62,No,4
+2023-04,Middle East & Africa,Cold & Flu Relief,17623,8.56,150852.88,3211.61,No,5
+2023-04,North America,Cold & Flu Relief,54442,8.7,473645.4,23941.75,No,3
+2023-04,Asia Pacific,Diabetes Care,17506,44.97,787244.82,10333.33,No,2
+2023-04,Europe,Diabetes Care,18868,44.61,841701.48,10395.27,No,4
+2023-04,Latin America,Diabetes Care,11055,44.31,489847.05,5793.41,No,6
+2023-04,Middle East & Africa,Diabetes Care,8093,44.11,356982.23,4134.67,No,4
+2023-04,North America,Diabetes Care,25798,44.85,1157040.3,21851.38,No,6
+2023-04,Asia Pacific,Pain Relief (OTC),53706,6.03,323847.18,14708.61,No,4
+2023-04,Europe,Pain Relief (OTC),61993,5.94,368238.42,19590.39,No,3
+2023-04,Latin America,Pain Relief (OTC),36503,5.94,216827.82,28174.3,Yes,5
+2023-04,Middle East & Africa,Pain Relief (OTC),24683,5.9,145629.7,11495.75,Yes,3
+2023-04,North America,Pain Relief (OTC),67728,6.14,415849.92,18509.51,No,2
+2023-05,Asia Pacific,Allergy Relief,38104,10.71,408093.84,12493.26,No,3
+2023-05,Europe,Allergy Relief,52267,10.83,566051.61,25335.24,Yes,3
+2023-05,Latin America,Allergy Relief,21577,10.81,233247.37,7857.35,No,4
+2023-05,Middle East & Africa,Allergy Relief,17656,11.01,194392.56,4827.68,No,6
+2023-05,North America,Allergy Relief,58799,10.84,637381.16,19560.81,No,5
+2023-05,Asia Pacific,Antibiotics (Rx),17544,24.55,430705.2,20958.11,No,3
+2023-05,Europe,Antibiotics (Rx),22433,25.1,563068.3,22174.36,No,4
+2023-05,Latin America,Antibiotics (Rx),10240,23.61,241766.4,9230.99,No,6
+2023-05,Middle East & Africa,Antibiotics (Rx),7026,24.11,169396.86,3923.84,No,5
+2023-05,North America,Antibiotics (Rx),25641,23.29,597178.89,29781.53,No,5
+2023-05,Asia Pacific,Cardiovascular (Rx),24773,37.93,939639.89,22005.88,No,3
+2023-05,Europe,Cardiovascular (Rx),31262,39.44,1232973.28,20627.35,No,6
+2023-05,Latin America,Cardiovascular (Rx),15104,38.14,576066.56,11461.38,No,4
+2023-05,Middle East & Africa,Cardiovascular (Rx),11607,36.38,422262.66,9405.79,No,6
+2023-05,North America,Cardiovascular (Rx),34062,37.33,1271534.46,17597.64,No,6
+2023-05,Asia Pacific,Cold & Flu Relief,29286,8.48,248345.28,17257.81,No,6
+2023-05,Europe,Cold & Flu Relief,29714,8.49,252271.86,9511.02,No,4
+2023-05,Latin America,Cold & Flu Relief,16752,8.7,145742.4,8593.29,No,3
+2023-05,Middle East & Africa,Cold & Flu Relief,12823,8.7,111560.1,4069.56,No,2
+2023-05,North America,Cold & Flu Relief,36254,8.41,304896.14,25887.32,No,4
+2023-05,Asia Pacific,Diabetes Care,18303,44.44,813385.32,16157.1,No,4
+2023-05,Europe,Diabetes Care,20101,44.41,892685.41,17742.49,No,4
+2023-05,Latin America,Diabetes Care,10443,45.78,478080.54,4591.9,No,4
+2023-05,Middle East & Africa,Diabetes Care,7337,45.83,336254.71,6518.98,No,5
+2023-05,North America,Diabetes Care,24260,44.24,1073262.4,16505.21,No,5
+2023-05,Asia Pacific,Pain Relief (OTC),58218,6.12,356294.16,14596.03,No,3
+2023-05,Europe,Pain Relief (OTC),74171,6.14,455409.94,37946.75,Yes,6
+2023-05,Latin America,Pain Relief (OTC),29741,5.81,172795.21,11261.0,No,3
+2023-05,Middle East & Africa,Pain Relief (OTC),23346,5.8,135406.8,6237.25,No,3
+2023-05,North America,Pain Relief (OTC),72812,6.09,443425.08,16499.85,No,4
+2023-06,Asia Pacific,Allergy Relief,37545,11.33,425384.85,20808.05,No,5
+2023-06,Europe,Allergy Relief,48694,11.35,552676.9,22340.2,Yes,5
+2023-06,Latin America,Allergy Relief,19314,10.82,208977.48,8705.67,No,2
+2023-06,Middle East & Africa,Allergy Relief,15246,10.96,167096.16,4736.79,No,6
+2023-06,North America,Allergy Relief,49021,10.69,524034.49,13553.97,No,4
+2023-06,Asia Pacific,Antibiotics (Rx),17325,23.53,407657.25,8048.11,No,4
+2023-06,Europe,Antibiotics (Rx),19863,23.91,474924.33,24033.6,No,3
+2023-06,Latin America,Antibiotics (Rx),8953,23.89,213887.17,7042.65,No,5
+2023-06,Middle East & Africa,Antibiotics (Rx),6738,23.77,160162.26,6529.01,No,3
+2023-06,North America,Antibiotics (Rx),23310,23.52,548251.2,32140.78,No,3
+2023-06,Asia Pacific,Cardiovascular (Rx),24811,37.05,919247.55,15142.01,No,4
+2023-06,Europe,Cardiovascular (Rx),30746,38.63,1187717.98,18111.92,No,5
+2023-06,Latin America,Cardiovascular (Rx),14828,38.2,566429.6,5209.84,No,3
+2023-06,Middle East & Africa,Cardiovascular (Rx),9996,37.86,378448.56,6266.91,No,4
+2023-06,North America,Cardiovascular (Rx),33435,38.31,1280894.85,27136.15,No,4
+2023-06,Asia Pacific,Cold & Flu Relief,20282,8.56,173613.92,18426.93,No,3
+2023-06,Europe,Cold & Flu Relief,23279,8.59,199966.61,10532.58,No,4
+2023-06,Latin America,Cold & Flu Relief,11619,8.65,100504.35,7844.14,No,5
+2023-06,Middle East & Africa,Cold & Flu Relief,11080,8.75,96950.0,11867.3,Yes,2
+2023-06,North America,Cold & Flu Relief,33111,8.47,280450.17,20278.16,No,6
+2023-06,Asia Pacific,Diabetes Care,16178,46.14,746452.92,20349.86,No,4
+2023-06,Europe,Diabetes Care,20923,44.24,925633.52,16800.88,No,3
+2023-06,Latin America,Diabetes Care,10095,45.46,458918.7,6543.43,No,4
+2023-06,Middle East & Africa,Diabetes Care,6522,46.85,305555.7,8923.34,No,3
+2023-06,North America,Diabetes Care,25437,43.74,1112614.38,15138.13,No,2
+2023-06,Asia Pacific,Pain Relief (OTC),52401,5.94,311261.94,20728.58,No,6
+2023-06,Europe,Pain Relief (OTC),64998,5.95,386738.1,11685.13,No,4
+2023-06,Latin America,Pain Relief (OTC),31523,6.19,195127.37,7777.25,No,4
+2023-06,Middle East & Africa,Pain Relief (OTC),21808,6.2,135209.6,4813.0,No,3
+2023-06,North America,Pain Relief (OTC),72170,5.91,426524.7,17251.57,No,6
+2023-07,Asia Pacific,Allergy Relief,29026,10.8,313480.8,11994.95,No,4
+2023-07,Europe,Allergy Relief,35636,11.28,401974.08,21481.7,No,5
+2023-07,Latin America,Allergy Relief,16410,10.72,175915.2,12672.63,No,4
+2023-07,Middle East & Africa,Allergy Relief,11362,11.35,128958.7,4305.78,No,6
+2023-07,North America,Allergy Relief,39822,11.14,443617.08,31131.47,No,4
+2023-07,Asia Pacific,Antibiotics (Rx),14691,24.32,357285.12,7790.25,No,4
+2023-07,Europe,Antibiotics (Rx),16939,23.41,396541.99,9728.0,No,4
+2023-07,Latin America,Antibiotics (Rx),9130,24.43,223045.9,8146.3,No,4
+2023-07,Middle East & Africa,Antibiotics (Rx),6642,25.37,168507.54,9391.32,No,6
+2023-07,North America,Antibiotics (Rx),22856,25.15,574828.4,49710.17,Yes,3
+2023-07,Asia Pacific,Cardiovascular (Rx),23029,38.54,887537.66,19082.97,No,4
+2023-07,Europe,Cardiovascular (Rx),29147,37.86,1103505.42,16669.68,No,5
+2023-07,Latin America,Cardiovascular (Rx),13137,37.58,493688.46,9608.51,No,4
+2023-07,Middle East & Africa,Cardiovascular (Rx),10291,38.67,397952.97,6824.08,No,5
+2023-07,North America,Cardiovascular (Rx),36503,37.35,1363387.05,20568.91,No,3
+2023-07,Asia Pacific,Cold & Flu Relief,19420,8.33,161768.6,10113.5,No,4
+2023-07,Europe,Cold & Flu Relief,19767,8.37,165449.79,25447.08,No,3
+2023-07,Latin America,Cold & Flu Relief,11961,8.34,99754.74,12455.83,Yes,4
+2023-07,Middle East & Africa,Cold & Flu Relief,8183,8.51,69637.33,4548.83,No,5
+2023-07,North America,Cold & Flu Relief,26647,8.41,224101.27,20493.48,No,4
+2023-07,Asia Pacific,Diabetes Care,16449,44.38,730006.62,23472.56,No,5
+2023-07,Europe,Diabetes Care,19766,44.73,884133.18,26018.12,No,4
+2023-07,Latin America,Diabetes Care,10339,44.93,464531.27,12774.24,No,4
+2023-07,Middle East & Africa,Diabetes Care,7271,45.02,327340.42,4316.77,No,6
+2023-07,North America,Diabetes Care,25407,45.52,1156526.64,29018.83,No,6
+2023-07,Asia Pacific,Pain Relief (OTC),53794,6.14,330295.16,22344.01,No,6
+2023-07,Europe,Pain Relief (OTC),61268,5.94,363931.92,20907.27,No,4
+2023-07,Latin America,Pain Relief (OTC),30240,6.07,183556.8,11949.24,No,5
+2023-07,Middle East & Africa,Pain Relief (OTC),23081,6.02,138947.62,7314.82,No,6
+2023-07,North America,Pain Relief (OTC),73123,6.1,446050.3,30059.34,No,2
+2023-08,Asia Pacific,Allergy Relief,24606,11.38,280016.28,43173.83,Yes,4
+2023-08,Europe,Allergy Relief,25867,11.03,285313.01,17828.25,No,3
+2023-08,Latin America,Allergy Relief,13306,11.08,147430.48,11934.45,No,5
+2023-08,Middle East & Africa,Allergy Relief,9555,11.04,105487.2,3416.31,No,5
+2023-08,North America,Allergy Relief,31469,10.96,344900.24,31170.12,No,3
+2023-08,Asia Pacific,Antibiotics (Rx),14590,24.47,357017.3,12871.66,No,3
+2023-08,Europe,Antibiotics (Rx),15967,23.87,381132.29,25688.66,No,5
+2023-08,Latin America,Antibiotics (Rx),9671,24.59,237809.89,19051.4,Yes,3
+2023-08,Middle East & Africa,Antibiotics (Rx),6153,23.84,146687.52,13580.78,Yes,4
+2023-08,North America,Antibiotics (Rx),23670,23.9,565713.0,19620.39,No,3
+2023-08,Asia Pacific,Cardiovascular (Rx),24984,36.61,914664.24,23229.68,No,4
+2023-08,Europe,Cardiovascular (Rx),30099,38.01,1144062.99,21999.86,No,5
+2023-08,Latin America,Cardiovascular (Rx),14439,38.42,554746.38,5221.13,No,5
+2023-08,Middle East & Africa,Cardiovascular (Rx),10673,38.27,408455.71,5972.58,No,4
+2023-08,North America,Cardiovascular (Rx),36167,38.25,1383387.75,22515.18,No,5
+2023-08,Asia Pacific,Cold & Flu Relief,22497,8.69,195498.93,21736.66,No,4
+2023-08,Europe,Cold & Flu Relief,25071,8.23,206334.33,22194.64,No,4
+2023-08,Latin America,Cold & Flu Relief,11211,8.65,96975.15,10801.57,No,2
+2023-08,Middle East & Africa,Cold & Flu Relief,8595,8.3,71338.5,9127.42,No,4
+2023-08,North America,Cold & Flu Relief,30728,8.92,274093.76,20321.63,No,2
+2023-08,Asia Pacific,Diabetes Care,20346,47.8,972538.8,31669.11,Yes,2
+2023-08,Europe,Diabetes Care,22597,46.86,1058895.42,22920.69,No,4
+2023-08,Latin America,Diabetes Care,10113,45.45,459635.85,12608.69,No,3
+2023-08,Middle East & Africa,Diabetes Care,7509,44.0,330396.0,8190.22,No,2
+2023-08,North America,Diabetes Care,24166,43.75,1057262.5,32576.73,No,2
+2023-08,Asia Pacific,Pain Relief (OTC),55309,6.22,344021.98,17919.45,No,5
+2023-08,Europe,Pain Relief (OTC),60254,6.25,376587.5,9855.09,No,2
+2023-08,Latin America,Pain Relief (OTC),32951,6.1,201001.1,11010.78,No,3
+2023-08,Middle East & Africa,Pain Relief (OTC),23834,6.14,146340.76,8861.85,No,4
+2023-08,North America,Pain Relief (OTC),79745,6.05,482457.25,15777.74,No,3
+2023-09,Asia Pacific,Allergy Relief,15824,11.3,178811.2,17512.71,No,6
+2023-09,Europe,Allergy Relief,21146,10.94,231337.24,23725.2,No,3
+2023-09,Latin America,Allergy Relief,10321,11.43,117969.03,6181.43,No,3
+2023-09,Middle East & Africa,Allergy Relief,8322,11.56,96202.32,16195.69,Yes,6
+2023-09,North America,Allergy Relief,26572,10.95,290963.4,57904.25,Yes,6
+2023-09,Asia Pacific,Antibiotics (Rx),17771,23.97,425970.87,11061.91,No,5
+2023-09,Europe,Antibiotics (Rx),19388,23.48,455230.24,17016.88,No,5
+2023-09,Latin America,Antibiotics (Rx),10180,23.68,241062.4,7077.69,No,3
+2023-09,Middle East & Africa,Antibiotics (Rx),7271,23.88,173631.48,8355.07,No,5
+2023-09,North America,Antibiotics (Rx),24038,24.33,584844.54,18143.74,No,4
+2023-09,Asia Pacific,Cardiovascular (Rx),27092,40.25,1090453.0,20364.51,No,3
+2023-09,Europe,Cardiovascular (Rx),32075,38.77,1243547.75,33006.34,Yes,2
+2023-09,Latin America,Cardiovascular (Rx),14081,37.52,528319.12,7372.8,No,3
+2023-09,Middle East & Africa,Cardiovascular (Rx),11528,38.32,441752.96,4688.73,No,6
+2023-09,North America,Cardiovascular (Rx),34806,39.06,1359522.36,18694.4,No,3
+2023-09,Asia Pacific,Cold & Flu Relief,28553,8.44,240987.32,13893.42,No,2
+2023-09,Europe,Cold & Flu Relief,40287,8.55,344453.85,44786.52,Yes,4
+2023-09,Latin America,Cold & Flu Relief,16894,8.27,139713.38,13278.54,No,4
+2023-09,Middle East & Africa,Cold & Flu Relief,12507,8.7,108810.9,5197.47,No,3
+2023-09,North America,Cold & Flu Relief,42327,8.46,358086.42,22833.73,No,5
+2023-09,Asia Pacific,Diabetes Care,19213,46.28,889177.64,21962.4,No,4
+2023-09,Europe,Diabetes Care,22440,44.51,998804.4,14878.18,No,2
+2023-09,Latin America,Diabetes Care,10799,45.26,488762.74,9117.25,No,5
+2023-09,Middle East & Africa,Diabetes Care,7924,44.42,351984.08,5063.09,No,4
+2023-09,North America,Diabetes Care,25009,45.32,1133407.88,14758.26,No,3
+2023-09,Asia Pacific,Pain Relief (OTC),54839,6.09,333969.51,11902.66,No,3
+2023-09,Europe,Pain Relief (OTC),60568,5.98,362196.64,26165.36,No,3
+2023-09,Latin America,Pain Relief (OTC),29464,6.0,176784.0,11978.31,No,6
+2023-09,Middle East & Africa,Pain Relief (OTC),21526,6.1,131308.6,5698.35,No,4
+2023-09,North America,Pain Relief (OTC),77655,6.17,479131.35,33156.66,No,3
+2023-10,Asia Pacific,Allergy Relief,15621,11.21,175111.41,21672.01,No,4
+2023-10,Europe,Allergy Relief,16951,10.96,185782.96,19870.15,No,5
+2023-10,Latin America,Allergy Relief,9180,11.41,104743.8,4748.62,No,5
+2023-10,Middle East & Africa,Allergy Relief,7347,10.83,79568.01,20282.91,Yes,4
+2023-10,North America,Allergy Relief,23691,11.05,261785.55,55300.92,Yes,3
+2023-10,Asia Pacific,Antibiotics (Rx),19185,24.28,465811.8,19679.6,No,3
+2023-10,Europe,Antibiotics (Rx),23838,23.83,568059.54,11656.67,No,6
+2023-10,Latin America,Antibiotics (Rx),11583,23.6,273358.8,6472.87,No,5
+2023-10,Middle East & Africa,Antibiotics (Rx),8738,24.13,210847.94,4231.81,No,3
+2023-10,North America,Antibiotics (Rx),32542,23.33,759204.86,47069.64,Yes,3
+2023-10,Asia Pacific,Cardiovascular (Rx),24930,36.92,920415.6,10786.24,No,3
+2023-10,Europe,Cardiovascular (Rx),30389,39.22,1191856.58,22748.28,No,4
+2023-10,Latin America,Cardiovascular (Rx),13940,38.65,538781.0,12552.2,No,4
+2023-10,Middle East & Africa,Cardiovascular (Rx),10547,38.5,406059.5,3527.97,No,2
+2023-10,North America,Cardiovascular (Rx),33839,39.04,1321074.56,28925.45,No,3
+2023-10,Asia Pacific,Cold & Flu Relief,39711,8.58,340720.38,8532.0,No,6
+2023-10,Europe,Cold & Flu Relief,44162,8.69,383767.78,22375.93,No,6
+2023-10,Latin America,Cold & Flu Relief,28742,8.52,244881.84,20861.14,Yes,2
+2023-10,Middle East & Africa,Cold & Flu Relief,16575,8.65,143373.75,6458.85,No,6
+2023-10,North America,Cold & Flu Relief,57898,8.59,497343.82,12019.3,No,3
+2023-10,Asia Pacific,Diabetes Care,18326,46.72,856190.72,14087.76,No,4
+2023-10,Europe,Diabetes Care,22850,44.96,1027336.0,24080.06,No,4
+2023-10,Latin America,Diabetes Care,11414,46.63,532234.82,12024.61,Yes,6
+2023-10,Middle East & Africa,Diabetes Care,8139,45.52,370487.28,5336.39,No,3
+2023-10,North America,Diabetes Care,26745,45.16,1207804.2,30495.41,No,3
+2023-10,Asia Pacific,Pain Relief (OTC),56411,6.04,340722.44,12428.74,No,4
+2023-10,Europe,Pain Relief (OTC),63031,6.17,388901.27,21944.02,No,5
+2023-10,Latin America,Pain Relief (OTC),31726,5.84,185279.84,11759.4,No,3
+2023-10,Middle East & Africa,Pain Relief (OTC),22552,5.98,134860.96,8704.32,No,5
+2023-10,North America,Pain Relief (OTC),82647,6.02,497534.94,46512.45,Yes,4
+2023-11,Asia Pacific,Allergy Relief,15497,11.72,181624.84,17440.87,No,5
+2023-11,Europe,Allergy Relief,20048,10.95,219525.6,23272.56,No,6
+2023-11,Latin America,Allergy Relief,10474,10.55,110500.7,5087.44,No,6
+2023-11,Middle East & Africa,Allergy Relief,7311,11.1,81152.1,4894.54,No,5
+2023-11,North America,Allergy Relief,23872,11.08,264501.76,14113.68,No,3
+2023-11,Asia Pacific,Antibiotics (Rx),21814,24.27,529425.78,16977.82,No,4
+2023-11,Europe,Antibiotics (Rx),27043,24.24,655522.32,23645.1,No,4
+2023-11,Latin America,Antibiotics (Rx),12700,23.93,303911.0,11269.87,No,2
+2023-11,Middle East & Africa,Antibiotics (Rx),8811,25.2,222037.2,7608.53,No,2
+2023-11,North America,Antibiotics (Rx),31379,24.83,779140.57,14222.86,No,2
+2023-11,Asia Pacific,Cardiovascular (Rx),25167,37.69,948544.23,16047.23,No,5
+2023-11,Europe,Cardiovascular (Rx),29852,38.4,1146316.8,11493.4,No,3
+2023-11,Latin America,Cardiovascular (Rx),15021,38.36,576205.56,12925.05,No,4
+2023-11,Middle East & Africa,Cardiovascular (Rx),11255,37.41,421049.55,9730.31,No,3
+2023-11,North America,Cardiovascular (Rx),34826,38.53,1341845.78,25121.12,No,3
+2023-11,Asia Pacific,Cold & Flu Relief,49810,8.69,432848.9,13118.59,No,5
+2023-11,Europe,Cold & Flu Relief,55895,8.49,474548.55,15435.95,No,4
+2023-11,Latin America,Cold & Flu Relief,30293,8.64,261731.52,6894.63,No,6
+2023-11,Middle East & Africa,Cold & Flu Relief,22589,8.53,192684.17,8820.82,No,4
+2023-11,North America,Cold & Flu Relief,67167,8.64,580322.88,32946.08,No,6
+2023-11,Asia Pacific,Diabetes Care,18151,46.19,838394.69,11055.96,No,2
+2023-11,Europe,Diabetes Care,22438,44.97,1009036.86,65349.48,Yes,4
+2023-11,Latin America,Diabetes Care,10231,45.66,467147.46,10532.32,No,4
+2023-11,Middle East & Africa,Diabetes Care,8666,45.53,394562.98,12695.67,Yes,4
+2023-11,North America,Diabetes Care,25462,44.66,1137132.92,18609.86,No,6
+2023-11,Asia Pacific,Pain Relief (OTC),52301,6.27,327927.27,17922.87,No,2
+2023-11,Europe,Pain Relief (OTC),62505,6.01,375655.05,16620.29,No,6
+2023-11,Latin America,Pain Relief (OTC),29716,5.97,177404.52,13207.79,No,6
+2023-11,Middle East & Africa,Pain Relief (OTC),21109,5.73,120954.57,8866.21,No,2
+2023-11,North America,Pain Relief (OTC),71258,6.04,430398.32,26678.99,No,6
+2023-12,Asia Pacific,Allergy Relief,21606,11.11,240042.66,13837.17,No,2
+2023-12,Europe,Allergy Relief,26615,11.34,301814.1,19162.03,No,6
+2023-12,Latin America,Allergy Relief,12547,10.36,129986.92,9385.64,No,6
+2023-12,Middle East & Africa,Allergy Relief,9387,10.65,99971.55,7787.07,No,4
+2023-12,North America,Allergy Relief,30784,11.13,342625.92,13755.24,No,3
+2023-12,Asia Pacific,Antibiotics (Rx),26928,24.25,653004.0,19523.4,No,2
+2023-12,Europe,Antibiotics (Rx),27800,24.73,687494.0,19451.35,No,3
+2023-12,Latin America,Antibiotics (Rx),14686,24.31,357016.66,8288.62,No,3
+2023-12,Middle East & Africa,Antibiotics (Rx),9828,24.42,239999.76,5038.54,No,3
+2023-12,North America,Antibiotics (Rx),37215,24.04,894648.6,15507.38,No,6
+2023-12,Asia Pacific,Cardiovascular (Rx),24910,38.93,969746.3,10293.49,No,2
+2023-12,Europe,Cardiovascular (Rx),28837,37.55,1082829.35,20370.87,No,4
+2023-12,Latin America,Cardiovascular (Rx),13977,38.94,544264.38,7547.05,No,4
+2023-12,Middle East & Africa,Cardiovascular (Rx),12106,38.24,462933.44,8069.15,No,4
+2023-12,North America,Cardiovascular (Rx),36461,38.24,1394268.64,23556.69,No,3
+2023-12,Asia Pacific,Cold & Flu Relief,54847,8.69,476620.43,14851.66,No,6
+2023-12,Europe,Cold & Flu Relief,77860,8.74,680496.4,21734.66,No,4
+2023-12,Latin America,Cold & Flu Relief,33670,8.41,283164.7,5672.44,No,6
+2023-12,Middle East & Africa,Cold & Flu Relief,24367,8.59,209312.53,6711.74,No,5
+2023-12,North America,Cold & Flu Relief,84755,8.77,743301.35,30111.89,No,3
+2023-12,Asia Pacific,Diabetes Care,19236,44.87,863119.32,10932.33,No,5
+2023-12,Europe,Diabetes Care,20858,45.7,953210.6,17265.87,No,3
+2023-12,Latin America,Diabetes Care,8400,43.95,369180.0,9192.36,No,2
+2023-12,Middle East & Africa,Diabetes Care,7517,45.93,345255.81,4331.9,No,5
+2023-12,North America,Diabetes Care,27028,44.71,1208421.88,11174.79,No,6
+2023-12,Asia Pacific,Pain Relief (OTC),49147,6.08,298813.76,20197.66,No,4
+2023-12,Europe,Pain Relief (OTC),62832,5.96,374478.72,10801.57,No,4
+2023-12,Latin America,Pain Relief (OTC),33785,6.17,208453.45,8788.09,No,5
+2023-12,Middle East & Africa,Pain Relief (OTC),22670,6.02,136473.4,7377.17,No,3
+2023-12,North America,Pain Relief (OTC),86352,5.75,496524.0,50157.88,Yes,6
+2024-01,Asia Pacific,Allergy Relief,31296,11.18,349889.28,9376.84,No,6
+2024-01,Europe,Allergy Relief,35396,10.83,383338.68,23612.43,No,5
+2024-01,Latin America,Allergy Relief,17048,11.06,188550.88,8418.47,No,5
+2024-01,Middle East & Africa,Allergy Relief,11918,10.93,130263.74,7749.44,No,2
+2024-01,North America,Allergy Relief,40543,11.16,452459.88,12891.31,No,4
+2024-01,Asia Pacific,Antibiotics (Rx),27119,24.08,653025.52,16493.9,No,5
+2024-01,Europe,Antibiotics (Rx),27562,24.52,675820.24,19883.61,No,6
+2024-01,Latin America,Antibiotics (Rx),12868,24.14,310633.52,10531.98,No,3
+2024-01,Middle East & Africa,Antibiotics (Rx),11307,24.3,274760.1,9856.01,Yes,4
+2024-01,North America,Antibiotics (Rx),38433,24.05,924313.65,59751.9,Yes,3
+2024-01,Asia Pacific,Cardiovascular (Rx),26195,37.77,989385.15,15049.15,No,3
+2024-01,Europe,Cardiovascular (Rx),30699,39.06,1199102.94,13104.08,No,4
+2024-01,Latin America,Cardiovascular (Rx),14741,36.66,540405.06,8575.08,No,4
+2024-01,Middle East & Africa,Cardiovascular (Rx),11573,38.35,443824.55,9998.89,No,4
+2024-01,North America,Cardiovascular (Rx),37583,39.38,1480018.54,30561.72,No,6
+2024-01,Asia Pacific,Cold & Flu Relief,58212,8.61,501205.32,20523.11,No,2
+2024-01,Europe,Cold & Flu Relief,74905,8.37,626954.85,16709.47,No,4
+2024-01,Latin America,Cold & Flu Relief,35991,8.62,310242.42,11362.5,No,3
+2024-01,Middle East & Africa,Cold & Flu Relief,27686,8.46,234223.56,6321.98,No,4
+2024-01,North America,Cold & Flu Relief,87658,8.24,722301.92,27825.39,No,4
+2024-01,Asia Pacific,Diabetes Care,18933,44.74,847062.42,19091.54,No,3
+2024-01,Europe,Diabetes Care,18489,46.47,859183.83,25014.82,No,6
+2024-01,Latin America,Diabetes Care,10039,44.68,448542.52,8153.03,No,4
+2024-01,Middle East & Africa,Diabetes Care,8696,45.57,396276.72,6200.07,No,3
+2024-01,North America,Diabetes Care,26236,46.46,1218924.56,29899.69,No,5
+2024-01,Asia Pacific,Pain Relief (OTC),55539,5.98,332123.22,13643.82,No,2
+2024-01,Europe,Pain Relief (OTC),70936,6.35,450443.6,14311.41,No,6
+2024-01,Latin America,Pain Relief (OTC),32302,6.2,200272.4,6687.18,No,5
+2024-01,Middle East & Africa,Pain Relief (OTC),20233,6.07,122814.31,9062.62,No,3
+2024-01,North America,Pain Relief (OTC),74959,6.09,456500.31,18059.81,No,2
+2024-02,Asia Pacific,Allergy Relief,38008,10.99,417707.92,9615.96,No,2
+2024-02,Europe,Allergy Relief,41598,10.92,454250.16,26242.51,No,5
+2024-02,Latin America,Allergy Relief,22616,11.22,253751.52,12473.99,No,5
+2024-02,Middle East & Africa,Allergy Relief,15289,11.04,168790.56,7985.94,No,4
+2024-02,North America,Allergy Relief,54656,11.27,615973.12,20739.71,No,6
+2024-02,Asia Pacific,Antibiotics (Rx),24536,23.83,584692.88,19750.71,No,4
+2024-02,Europe,Antibiotics (Rx),30264,24.25,733902.0,27266.29,No,5
+2024-02,Latin America,Antibiotics (Rx),14430,24.49,353390.7,10885.98,No,4
+2024-02,Middle East & Africa,Antibiotics (Rx),10790,23.84,257233.6,8336.19,No,4
+2024-02,North America,Antibiotics (Rx),36016,23.3,839172.8,31348.2,No,4
+2024-02,Asia Pacific,Cardiovascular (Rx),24242,37.02,897438.84,8306.55,No,5
+2024-02,Europe,Cardiovascular (Rx),30080,37.66,1132812.8,17147.14,No,2
+2024-02,Latin America,Cardiovascular (Rx),13815,38.01,525108.15,11029.24,No,3
+2024-02,Middle East & Africa,Cardiovascular (Rx),11454,39.22,449225.88,6931.32,No,4
+2024-02,North America,Cardiovascular (Rx),39569,38.35,1517471.15,22114.93,No,6
+2024-02,Asia Pacific,Cold & Flu Relief,65687,8.25,541917.75,11592.19,No,6
+2024-02,Europe,Cold & Flu Relief,70538,8.72,615091.36,12944.6,No,3
+2024-02,Latin America,Cold & Flu Relief,36726,8.32,305560.32,10144.77,No,4
+2024-02,Middle East & Africa,Cold & Flu Relief,23615,8.39,198129.85,6963.7,No,5
+2024-02,North America,Cold & Flu Relief,99638,8.42,838951.96,37227.1,Yes,3
+2024-02,Asia Pacific,Diabetes Care,16911,44.11,745944.21,16928.38,No,6
+2024-02,Europe,Diabetes Care,20451,46.96,960378.96,15644.45,No,6
+2024-02,Latin America,Diabetes Care,9944,46.7,464384.8,9670.17,No,4
+2024-02,Middle East & Africa,Diabetes Care,6434,44.79,288178.86,7411.34,No,4
+2024-02,North America,Diabetes Care,26558,46.15,1225651.7,33061.2,No,4
+2024-02,Asia Pacific,Pain Relief (OTC),52963,6.12,324133.56,12406.56,No,6
+2024-02,Europe,Pain Relief (OTC),56744,6.03,342166.32,19229.19,No,3
+2024-02,Latin America,Pain Relief (OTC),32122,5.88,188877.36,10529.33,No,3
+2024-02,Middle East & Africa,Pain Relief (OTC),24022,5.78,138847.16,3471.55,No,5
+2024-02,North America,Pain Relief (OTC),69272,6.31,437106.32,14422.35,No,6
+2024-03,Asia Pacific,Allergy Relief,40777,11.29,460372.33,16770.47,No,5
+2024-03,Europe,Allergy Relief,56458,10.83,611440.14,59609.06,Yes,4
+2024-03,Latin America,Allergy Relief,24636,10.86,267546.96,11630.32,No,5
+2024-03,Middle East & Africa,Allergy Relief,19128,11.21,214424.88,8813.86,No,4
+2024-03,North America,Allergy Relief,59373,10.85,644197.05,19275.14,No,4
+2024-03,Asia Pacific,Antibiotics (Rx),25482,24.48,623799.36,40762.83,Yes,6
+2024-03,Europe,Antibiotics (Rx),28984,23.93,693587.12,15761.1,No,4
+2024-03,Latin America,Antibiotics (Rx),13668,24.01,328168.68,5226.44,No,4
+2024-03,Middle East & Africa,Antibiotics (Rx),9713,24.46,237579.98,4290.69,No,3
+2024-03,North America,Antibiotics (Rx),30176,23.41,706420.16,33734.61,No,3
+2024-03,Asia Pacific,Cardiovascular (Rx),26943,38.96,1049699.28,16218.67,No,5
+2024-03,Europe,Cardiovascular (Rx),30428,38.44,1169652.32,11224.58,No,6
+2024-03,Latin America,Cardiovascular (Rx),14588,37.88,552593.44,9433.27,No,2
+2024-03,Middle East & Africa,Cardiovascular (Rx),11292,39.13,441855.96,8593.94,No,4
+2024-03,North America,Cardiovascular (Rx),38263,39.43,1508710.09,32882.37,No,6
+2024-03,Asia Pacific,Cold & Flu Relief,49388,8.66,427700.08,10064.48,No,2
+2024-03,Europe,Cold & Flu Relief,62824,8.56,537773.44,14308.5,No,5
+2024-03,Latin America,Cold & Flu Relief,35197,8.4,295654.8,16608.95,Yes,5
+2024-03,Middle East & Africa,Cold & Flu Relief,21575,8.36,180367.0,7579.79,No,6
+2024-03,North America,Cold & Flu Relief,68113,8.21,559207.73,28583.96,No,5
+2024-03,Asia Pacific,Diabetes Care,15829,46.55,736839.95,13915.31,No,3
+2024-03,Europe,Diabetes Care,22519,46.77,1053213.63,8810.8,No,6
+2024-03,Latin America,Diabetes Care,11227,45.09,506225.43,11631.92,No,5
+2024-03,Middle East & Africa,Diabetes Care,7805,45.77,357234.85,9511.43,No,3
+2024-03,North America,Diabetes Care,25641,47.15,1208973.15,33471.87,No,2
+2024-03,Asia Pacific,Pain Relief (OTC),51676,6.04,312123.04,8831.0,No,4
+2024-03,Europe,Pain Relief (OTC),57929,6.12,354525.48,25450.65,No,2
+2024-03,Latin America,Pain Relief (OTC),31512,6.11,192538.32,13034.05,No,3
+2024-03,Middle East & Africa,Pain Relief (OTC),18484,6.16,113861.44,9339.05,No,3
+2024-03,North America,Pain Relief (OTC),76052,6.01,457072.52,24545.95,No,5
+2024-04,Asia Pacific,Allergy Relief,44894,11.08,497425.52,15277.96,No,4
+2024-04,Europe,Allergy Relief,58797,11.05,649706.85,17890.15,Yes,2
+2024-04,Latin America,Allergy Relief,25459,11.27,286922.93,4483.83,No,5
+2024-04,Middle East & Africa,Allergy Relief,20014,11.02,220554.28,5560.34,No,4
+2024-04,North America,Allergy Relief,61557,11.03,678973.71,33368.07,No,3
+2024-04,Asia Pacific,Antibiotics (Rx),18671,24.4,455572.4,20401.18,No,3
+2024-04,Europe,Antibiotics (Rx),24159,23.94,578366.46,11059.64,No,4
+2024-04,Latin America,Antibiotics (Rx),11263,23.68,266707.84,11013.13,No,3
+2024-04,Middle East & Africa,Antibiotics (Rx),7514,24.12,181237.68,5894.48,No,4
+2024-04,North America,Antibiotics (Rx),29460,24.3,715878.0,18092.94,No,6
+2024-04,Asia Pacific,Cardiovascular (Rx),29037,37.5,1088887.5,27824.16,Yes,4
+2024-04,Europe,Cardiovascular (Rx),30469,38.17,1163001.73,24452.69,No,4
+2024-04,Latin America,Cardiovascular (Rx),15169,39.18,594321.42,16663.55,Yes,5
+2024-04,Middle East & Africa,Cardiovascular (Rx),10908,37.89,413304.12,5951.61,No,2
+2024-04,North America,Cardiovascular (Rx),41131,39.67,1631666.77,52408.2,Yes,3
+2024-04,Asia Pacific,Cold & Flu Relief,37712,8.64,325831.68,16369.17,No,5
+2024-04,Europe,Cold & Flu Relief,50128,8.78,440123.84,13752.26,No,6
+2024-04,Latin America,Cold & Flu Relief,23781,8.61,204754.41,11674.45,No,3
+2024-04,Middle East & Africa,Cold & Flu Relief,16505,8.33,137486.65,7071.26,No,3
+2024-04,North America,Cold & Flu Relief,48725,8.85,431216.25,28660.0,No,6
+2024-04,Asia Pacific,Diabetes Care,18336,47.34,868026.24,22056.41,No,4
+2024-04,Europe,Diabetes Care,23577,43.52,1026071.04,30586.42,Yes,6
+2024-04,Latin America,Diabetes Care,9830,43.9,431537.0,7771.17,No,5
+2024-04,Middle East & Africa,Diabetes Care,8102,45.66,369937.32,8424.4,No,4
+2024-04,North America,Diabetes Care,24760,46.18,1143416.8,26251.02,No,3
+2024-04,Asia Pacific,Pain Relief (OTC),58337,6.12,357022.44,14971.79,No,3
+2024-04,Europe,Pain Relief (OTC),64933,5.98,388299.34,41322.01,Yes,4
+2024-04,Latin America,Pain Relief (OTC),29643,6.05,179340.15,9275.8,No,4
+2024-04,Middle East & Africa,Pain Relief (OTC),21693,6.11,132544.23,5726.37,No,3
+2024-04,North America,Pain Relief (OTC),89154,6.2,552754.8,50456.91,Yes,5
+2024-05,Asia Pacific,Allergy Relief,42399,10.89,461725.11,22835.88,No,4
+2024-05,Europe,Allergy Relief,52341,11.35,594070.35,17090.0,No,6
+2024-05,Latin America,Allergy Relief,25921,10.83,280724.43,4858.01,No,4
+2024-05,Middle East & Africa,Allergy Relief,16809,11.08,186243.72,3883.23,No,3
+2024-05,North America,Allergy Relief,63471,11.12,705797.52,17745.86,No,4
+2024-05,Asia Pacific,Antibiotics (Rx),16746,23.4,391856.4,15762.48,No,3
+2024-05,Europe,Antibiotics (Rx),20863,23.94,499460.22,25410.84,No,3
+2024-05,Latin America,Antibiotics (Rx),10657,23.74,252997.18,26057.64,Yes,3
+2024-05,Middle East & Africa,Antibiotics (Rx),7549,24.97,188498.53,8896.55,No,4
+2024-05,North America,Antibiotics (Rx),25164,24.24,609975.36,18308.6,No,4
+2024-05,Asia Pacific,Cardiovascular (Rx),25531,38.87,992389.97,12622.94,No,5
+2024-05,Europe,Cardiovascular (Rx),34305,39.27,1347157.35,26051.56,No,3
+2024-05,Latin America,Cardiovascular (Rx),15500,37.72,584660.0,4533.0,No,6
+2024-05,Middle East & Africa,Cardiovascular (Rx),11688,38.91,454780.08,6897.71,No,5
+2024-05,North America,Cardiovascular (Rx),35029,36.81,1289417.49,26039.04,No,2
+2024-05,Asia Pacific,Cold & Flu Relief,33556,8.28,277843.68,29447.2,Yes,4
+2024-05,Europe,Cold & Flu Relief,32454,8.43,273587.22,24557.92,No,6
+2024-05,Latin America,Cold & Flu Relief,16811,8.62,144910.82,9316.71,No,6
+2024-05,Middle East & Africa,Cold & Flu Relief,12739,8.6,109555.4,5059.26,No,4
+2024-05,North America,Cold & Flu Relief,44845,8.69,389703.05,32352.61,No,2
+2024-05,Asia Pacific,Diabetes Care,18397,46.0,846262.0,15926.63,No,3
+2024-05,Europe,Diabetes Care,23046,45.07,1038683.22,27445.57,No,6
+2024-05,Latin America,Diabetes Care,11211,46.04,516154.44,9699.77,No,3
+2024-05,Middle East & Africa,Diabetes Care,8033,46.89,376667.37,5219.59,No,5
+2024-05,North America,Diabetes Care,31272,44.49,1391291.28,47057.76,Yes,4
+2024-05,Asia Pacific,Pain Relief (OTC),57101,6.22,355168.22,12161.13,No,4
+2024-05,Europe,Pain Relief (OTC),69651,5.94,413726.94,13698.81,No,3
+2024-05,Latin America,Pain Relief (OTC),31344,6.1,191198.4,10205.56,No,5
+2024-05,Middle East & Africa,Pain Relief (OTC),20700,6.06,125442.0,4745.62,No,3
+2024-05,North America,Pain Relief (OTC),73895,5.98,441892.1,28742.18,No,6
+2024-06,Asia Pacific,Allergy Relief,40276,11.13,448271.88,19274.56,No,5
+2024-06,Europe,Allergy Relief,42141,11.04,465236.64,20233.3,No,4
+2024-06,Latin America,Allergy Relief,20338,11.2,227785.6,7365.21,No,3
+2024-06,Middle East & Africa,Allergy Relief,17003,11.36,193154.08,18553.08,Yes,5
+2024-06,North America,Allergy Relief,50480,11.15,562852.0,11336.51,No,4
+2024-06,Asia Pacific,Antibiotics (Rx),16148,24.44,394657.12,12524.72,No,6
+2024-06,Europe,Antibiotics (Rx),17933,24.27,435233.91,23580.99,No,3
+2024-06,Latin America,Antibiotics (Rx),9771,23.75,232061.25,12069.77,No,5
+2024-06,Middle East & Africa,Antibiotics (Rx),6549,23.76,155604.24,3331.73,No,4
+2024-06,North America,Antibiotics (Rx),23257,24.85,577936.45,21316.73,No,3
+2024-06,Asia Pacific,Cardiovascular (Rx),26349,38.69,1019442.81,22165.4,No,4
+2024-06,Europe,Cardiovascular (Rx),35025,39.21,1373330.25,49508.1,Yes,3
+2024-06,Latin America,Cardiovascular (Rx),14850,37.38,555093.0,8542.68,No,3
+2024-06,Middle East & Africa,Cardiovascular (Rx),12923,37.69,487067.87,12368.67,Yes,5
+2024-06,North America,Cardiovascular (Rx),36244,38.52,1396118.88,23359.34,No,4
+2024-06,Asia Pacific,Cold & Flu Relief,20455,8.78,179594.9,13146.3,No,4
+2024-06,Europe,Cold & Flu Relief,23429,8.7,203832.3,10069.96,No,4
+2024-06,Latin America,Cold & Flu Relief,12607,8.55,107789.85,5919.69,No,2
+2024-06,Middle East & Africa,Cold & Flu Relief,9074,8.42,76403.08,9806.72,No,4
+2024-06,North America,Cold & Flu Relief,29850,8.7,259695.0,21718.8,No,5
+2024-06,Asia Pacific,Diabetes Care,17961,44.65,801958.65,21153.05,No,4
+2024-06,Europe,Diabetes Care,21302,43.55,927702.1,13161.87,No,3
+2024-06,Latin America,Diabetes Care,12232,46.62,570255.84,28131.28,Yes,3
+2024-06,Middle East & Africa,Diabetes Care,7623,45.18,344407.14,9120.99,No,3
+2024-06,North America,Diabetes Care,26935,44.89,1209112.15,17195.48,No,4
+2024-06,Asia Pacific,Pain Relief (OTC),52856,5.87,310264.72,16276.11,No,5
+2024-06,Europe,Pain Relief (OTC),66676,6.01,400722.76,52149.76,Yes,6
+2024-06,Latin America,Pain Relief (OTC),32439,5.97,193660.83,9431.1,No,2
+2024-06,Middle East & Africa,Pain Relief (OTC),21155,6.39,135180.45,9077.33,No,5
+2024-06,North America,Pain Relief (OTC),74035,6.09,450873.15,29859.4,No,6
+2024-07,Asia Pacific,Allergy Relief,30862,11.18,345037.16,23028.21,No,4
+2024-07,Europe,Allergy Relief,37404,11.49,429771.96,15777.19,No,4
+2024-07,Latin America,Allergy Relief,20258,11.21,227092.18,22979.48,Yes,6
+2024-07,Middle East & Africa,Allergy Relief,12618,11.48,144854.64,7973.49,No,6
+2024-07,North America,Allergy Relief,40597,11.09,450220.73,17378.34,No,5
+2024-07,Asia Pacific,Antibiotics (Rx),14492,24.67,357517.64,10968.9,No,2
+2024-07,Europe,Antibiotics (Rx),16305,24.54,400124.7,27103.48,No,5
+2024-07,Latin America,Antibiotics (Rx),9496,24.63,233886.48,9466.34,No,3
+2024-07,Middle East & Africa,Antibiotics (Rx),5942,24.77,147183.34,9513.42,No,3
+2024-07,North America,Antibiotics (Rx),21302,25.07,534041.14,16414.67,No,4
+2024-07,Asia Pacific,Cardiovascular (Rx),27440,37.53,1029823.2,14115.15,No,3
+2024-07,Europe,Cardiovascular (Rx),31016,39.09,1212415.44,14940.93,No,3
+2024-07,Latin America,Cardiovascular (Rx),15951,37.45,597364.95,9219.68,Yes,4
+2024-07,Middle East & Africa,Cardiovascular (Rx),10888,40.76,443794.88,5333.88,No,6
+2024-07,North America,Cardiovascular (Rx),39384,37.87,1491472.08,28397.19,No,4
+2024-07,Asia Pacific,Cold & Flu Relief,22560,8.43,190180.8,35622.95,Yes,5
+2024-07,Europe,Cold & Flu Relief,22431,8.57,192233.67,13215.29,No,5
+2024-07,Latin America,Cold & Flu Relief,10946,8.66,94792.36,10314.78,No,3
+2024-07,Middle East & Africa,Cold & Flu Relief,7472,8.43,62988.96,7459.57,No,6
+2024-07,North America,Cold & Flu Relief,29955,8.68,260009.4,48088.81,Yes,4
+2024-07,Asia Pacific,Diabetes Care,19266,45.31,872942.46,21029.09,No,2
+2024-07,Europe,Diabetes Care,21076,45.88,966966.88,16833.01,No,5
+2024-07,Latin America,Diabetes Care,11033,44.53,491299.49,10856.74,No,3
+2024-07,Middle East & Africa,Diabetes Care,7792,44.86,349549.12,7434.89,No,4
+2024-07,North America,Diabetes Care,25143,45.78,1151046.54,32529.31,Yes,4
+2024-07,Asia Pacific,Pain Relief (OTC),51227,6.01,307874.27,16206.57,No,2
+2024-07,Europe,Pain Relief (OTC),60440,6.1,368684.0,24045.84,No,5
+2024-07,Latin America,Pain Relief (OTC),35873,6.17,221336.41,24626.21,Yes,5
+2024-07,Middle East & Africa,Pain Relief (OTC),23575,6.01,141685.75,8148.35,No,6
+2024-07,North America,Pain Relief (OTC),65587,5.97,391554.39,18885.49,No,4
+2024-08,Asia Pacific,Allergy Relief,23394,10.78,252187.32,14608.17,No,5
+2024-08,Europe,Allergy Relief,25623,11.04,282877.92,20644.16,No,4
+2024-08,Latin America,Allergy Relief,13648,10.91,148899.68,5206.38,No,4
+2024-08,Middle East & Africa,Allergy Relief,9250,11.01,101842.5,7264.02,No,6
+2024-08,North America,Allergy Relief,31894,11.5,366781.0,15866.54,No,5
+2024-08,Asia Pacific,Antibiotics (Rx),15355,24.2,371591.0,17899.51,No,2
+2024-08,Europe,Antibiotics (Rx),18588,23.97,445554.36,25678.18,No,3
+2024-08,Latin America,Antibiotics (Rx),9650,23.95,231117.5,5566.43,No,6
+2024-08,Middle East & Africa,Antibiotics (Rx),6736,23.96,161394.56,4905.9,No,6
+2024-08,North America,Antibiotics (Rx),24146,23.86,576123.56,24860.69,No,4
+2024-08,Asia Pacific,Cardiovascular (Rx),26771,40.18,1075658.78,16404.35,No,5
+2024-08,Europe,Cardiovascular (Rx),28016,38.6,1081417.6,25904.95,No,5
+2024-08,Latin America,Cardiovascular (Rx),14789,37.85,559763.65,8396.0,No,4
+2024-08,Middle East & Africa,Cardiovascular (Rx),11339,37.09,420563.51,3840.89,No,3
+2024-08,North America,Cardiovascular (Rx),35780,38.53,1378603.4,14859.79,No,2
+2024-08,Asia Pacific,Cold & Flu Relief,20593,8.47,174422.71,20233.67,No,4
+2024-08,Europe,Cold & Flu Relief,25425,8.62,219163.5,18455.94,No,4
+2024-08,Latin America,Cold & Flu Relief,12794,8.66,110796.04,11894.48,No,5
+2024-08,Middle East & Africa,Cold & Flu Relief,8731,8.09,70633.79,8703.62,No,3
+2024-08,North America,Cold & Flu Relief,30087,8.83,265668.21,24566.66,No,5
+2024-08,Asia Pacific,Diabetes Care,19651,44.62,876827.62,21656.44,No,5
+2024-08,Europe,Diabetes Care,21930,43.96,964042.8,14196.1,No,6
+2024-08,Latin America,Diabetes Care,10894,45.12,491537.28,11686.52,No,6
+2024-08,Middle East & Africa,Diabetes Care,7931,44.66,354198.46,4445.34,No,3
+2024-08,North America,Diabetes Care,25488,46.12,1175506.56,24649.03,No,3
+2024-08,Asia Pacific,Pain Relief (OTC),61201,5.97,365369.97,22920.84,No,6
+2024-08,Europe,Pain Relief (OTC),63126,6.07,383174.82,17467.32,No,4
+2024-08,Latin America,Pain Relief (OTC),31963,5.99,191458.37,11204.36,No,6
+2024-08,Middle East & Africa,Pain Relief (OTC),20525,6.18,126844.5,9868.75,No,4
+2024-08,North America,Pain Relief (OTC),75190,6.06,455651.4,33539.8,No,4
+2024-09,Asia Pacific,Allergy Relief,19569,10.86,212519.34,24982.81,Yes,5
+2024-09,Europe,Allergy Relief,18872,11.16,210611.52,14814.45,No,6
+2024-09,Latin America,Allergy Relief,9676,11.25,108855.0,13659.3,No,5
+2024-09,Middle East & Africa,Allergy Relief,8105,10.92,88506.6,9348.77,Yes,3
+2024-09,North America,Allergy Relief,25079,10.98,275367.42,14316.49,No,6
+2024-09,Asia Pacific,Antibiotics (Rx),18791,24.24,455493.84,16718.95,No,3
+2024-09,Europe,Antibiotics (Rx),21600,23.53,508248.0,18318.07,No,3
+2024-09,Latin America,Antibiotics (Rx),10758,24.22,260558.76,11276.58,No,4
+2024-09,Middle East & Africa,Antibiotics (Rx),7541,24.23,182718.43,5753.84,No,2
+2024-09,North America,Antibiotics (Rx),29636,23.9,708300.4,42735.56,Yes,4
+2024-09,Asia Pacific,Cardiovascular (Rx),27701,38.98,1079784.98,9845.72,No,5
+2024-09,Europe,Cardiovascular (Rx),37758,37.71,1423854.18,33099.92,Yes,4
+2024-09,Latin America,Cardiovascular (Rx),15669,38.64,605450.16,22444.91,Yes,6
+2024-09,Middle East & Africa,Cardiovascular (Rx),11444,38.28,438076.32,5088.7,No,6
+2024-09,North America,Cardiovascular (Rx),40877,39.75,1624860.75,23275.39,No,5
+2024-09,Asia Pacific,Cold & Flu Relief,32273,8.53,275288.69,19661.58,No,6
+2024-09,Europe,Cold & Flu Relief,35397,8.71,308307.87,10843.79,No,5
+2024-09,Latin America,Cold & Flu Relief,17215,8.67,149254.05,5425.68,No,4
+2024-09,Middle East & Africa,Cold & Flu Relief,12551,8.72,109444.72,5455.22,No,5
+2024-09,North America,Cold & Flu Relief,43885,8.73,383116.05,10963.94,No,4
+2024-09,Asia Pacific,Diabetes Care,18818,45.43,854901.74,8627.13,No,5
+2024-09,Europe,Diabetes Care,19265,45.7,880410.5,22587.5,No,3
+2024-09,Latin America,Diabetes Care,10177,44.6,453894.2,11010.86,No,5
+2024-09,Middle East & Africa,Diabetes Care,7537,44.77,337431.49,9100.99,No,5
+2024-09,North America,Diabetes Care,24588,46.49,1143096.12,19027.02,No,5
+2024-09,Asia Pacific,Pain Relief (OTC),55705,6.18,344256.9,14390.09,No,6
+2024-09,Europe,Pain Relief (OTC),73934,6.02,445082.68,42563.51,Yes,4
+2024-09,Latin America,Pain Relief (OTC),35955,5.85,210336.75,12575.47,Yes,3
+2024-09,Middle East & Africa,Pain Relief (OTC),23277,6.28,146179.56,9469.29,Yes,4
+2024-09,North America,Pain Relief (OTC),67376,6.1,410993.6,11825.22,No,2
+2024-10,Asia Pacific,Allergy Relief,15309,11.12,170236.08,13453.6,No,4
+2024-10,Europe,Allergy Relief,17956,11.05,198413.8,12613.38,No,3
+2024-10,Latin America,Allergy Relief,9318,11.42,106411.56,13678.61,No,3
+2024-10,Middle East & Africa,Allergy Relief,5983,11.18,66889.94,8645.16,No,2
+2024-10,North America,Allergy Relief,21334,11.5,245341.0,20764.23,No,4
+2024-10,Asia Pacific,Antibiotics (Rx),20300,24.15,490245.0,13552.36,No,5
+2024-10,Europe,Antibiotics (Rx),25172,24.25,610421.0,15249.47,No,5
+2024-10,Latin America,Antibiotics (Rx),11337,24.36,276169.32,9640.08,No,5
+2024-10,Middle East & Africa,Antibiotics (Rx),8842,25.09,221845.78,4761.59,No,4
+2024-10,North America,Antibiotics (Rx),31616,24.2,765107.2,17677.57,No,6
+2024-10,Asia Pacific,Cardiovascular (Rx),25424,37.4,950857.6,22109.34,No,3
+2024-10,Europe,Cardiovascular (Rx),31142,40.39,1257825.38,26512.91,No,4
+2024-10,Latin America,Cardiovascular (Rx),16006,38.53,616711.18,8524.87,No,6
+2024-10,Middle East & Africa,Cardiovascular (Rx),9414,36.54,343987.56,4746.38,No,4
+2024-10,North America,Cardiovascular (Rx),41767,37.89,1582551.63,51445.86,Yes,5
+2024-10,Asia Pacific,Cold & Flu Relief,42620,8.66,369089.2,12197.18,No,3
+2024-10,Europe,Cold & Flu Relief,41840,8.56,358150.4,17486.41,No,3
+2024-10,Latin America,Cold & Flu Relief,25796,8.68,223909.28,29863.23,Yes,4
+2024-10,Middle East & Africa,Cold & Flu Relief,16721,8.54,142797.34,4955.23,No,5
+2024-10,North America,Cold & Flu Relief,56326,8.61,484966.86,23226.1,No,4
+2024-10,Asia Pacific,Diabetes Care,18758,46.36,869620.88,16956.24,No,4
+2024-10,Europe,Diabetes Care,22236,45.51,1011960.36,25465.51,No,3
+2024-10,Latin America,Diabetes Care,10564,45.33,478866.12,6744.51,No,3
+2024-10,Middle East & Africa,Diabetes Care,8195,44.84,367463.8,4765.88,No,2
+2024-10,North America,Diabetes Care,25539,44.1,1126269.9,43531.25,Yes,3
+2024-10,Asia Pacific,Pain Relief (OTC),60331,6.22,375258.82,33507.36,Yes,4
+2024-10,Europe,Pain Relief (OTC),61617,6.09,375247.53,20625.86,No,2
+2024-10,Latin America,Pain Relief (OTC),30807,6.08,187306.56,10068.88,No,3
+2024-10,Middle East & Africa,Pain Relief (OTC),23533,5.88,138374.04,8737.82,No,2
+2024-10,North America,Pain Relief (OTC),76864,6.05,465027.2,28694.55,No,6
+2024-11,Asia Pacific,Allergy Relief,18764,11.01,206591.64,21402.77,No,6
+2024-11,Europe,Allergy Relief,20801,10.96,227978.96,18665.75,No,6
+2024-11,Latin America,Allergy Relief,9842,10.95,107769.9,12198.38,No,3
+2024-11,Middle East & Africa,Allergy Relief,7313,11.0,80443.0,5073.7,No,4
+2024-11,North America,Allergy Relief,25259,11.6,293004.4,26769.0,No,2
+2024-11,Asia Pacific,Antibiotics (Rx),23750,24.42,579975.0,22973.32,No,5
+2024-11,Europe,Antibiotics (Rx),28524,24.18,689710.32,19591.66,No,4
+2024-11,Latin America,Antibiotics (Rx),13250,24.37,322902.5,5316.07,No,3
+2024-11,Middle East & Africa,Antibiotics (Rx),10396,25.5,265098.0,4581.92,No,3
+2024-11,North America,Antibiotics (Rx),32474,24.56,797561.44,31537.45,No,3
+2024-11,Asia Pacific,Cardiovascular (Rx),28142,39.86,1121740.12,13272.91,No,3
+2024-11,Europe,Cardiovascular (Rx),26816,39.01,1046092.16,25335.7,No,6
+2024-11,Latin America,Cardiovascular (Rx),14731,39.62,583642.22,4927.48,No,3
+2024-11,Middle East & Africa,Cardiovascular (Rx),11883,37.74,448464.42,5598.64,No,6
+2024-11,North America,Cardiovascular (Rx),35837,37.24,1334569.88,19944.95,No,4
+2024-11,Asia Pacific,Cold & Flu Relief,53309,8.42,448861.78,15823.51,No,5
+2024-11,Europe,Cold & Flu Relief,55598,8.52,473694.96,9830.9,No,4
+2024-11,Latin America,Cold & Flu Relief,33382,8.27,276069.14,5719.1,No,3
+2024-11,Middle East & Africa,Cold & Flu Relief,26308,8.46,222565.68,10739.44,Yes,3
+2024-11,North America,Cold & Flu Relief,73426,8.54,627058.04,25927.69,No,3
+2024-11,Asia Pacific,Diabetes Care,19621,45.91,900800.11,13496.13,No,3
+2024-11,Europe,Diabetes Care,26510,45.32,1201433.2,28344.15,Yes,3
+2024-11,Latin America,Diabetes Care,10093,45.71,461351.03,5095.91,No,6
+2024-11,Middle East & Africa,Diabetes Care,8173,47.48,388054.04,4083.54,No,5
+2024-11,North America,Diabetes Care,28961,45.82,1326993.02,81549.91,Yes,3
+2024-11,Asia Pacific,Pain Relief (OTC),50238,6.23,312982.74,16286.36,No,5
+2024-11,Europe,Pain Relief (OTC),64743,6.09,394284.87,12783.5,No,3
+2024-11,Latin America,Pain Relief (OTC),32064,6.32,202644.48,7195.46,No,4
+2024-11,Middle East & Africa,Pain Relief (OTC),23006,6.4,147238.4,4206.87,No,2
+2024-11,North America,Pain Relief (OTC),87908,6.06,532722.48,47294.83,Yes,4
+2024-12,Asia Pacific,Allergy Relief,24276,11.22,272376.72,12052.41,No,5
+2024-12,Europe,Allergy Relief,27373,11.51,315063.23,12675.56,No,3
+2024-12,Latin America,Allergy Relief,13780,11.47,158056.6,10861.77,No,3
+2024-12,Middle East & Africa,Allergy Relief,9358,11.68,109301.44,5620.83,No,6
+2024-12,North America,Allergy Relief,35052,11.06,387675.12,20860.18,No,6
+2024-12,Asia Pacific,Antibiotics (Rx),28589,23.49,671555.61,22439.67,No,5
+2024-12,Europe,Antibiotics (Rx),29537,24.72,730154.64,58975.08,Yes,3
+2024-12,Latin America,Antibiotics (Rx),13445,24.35,327385.75,5791.79,No,3
+2024-12,Middle East & Africa,Antibiotics (Rx),10317,24.35,251218.95,7709.93,Yes,3
+2024-12,North America,Antibiotics (Rx),34988,23.67,828165.96,31349.8,No,2
+2024-12,Asia Pacific,Cardiovascular (Rx),29099,38.68,1125549.32,9644.08,No,2
+2024-12,Europe,Cardiovascular (Rx),28568,38.49,1099582.32,17099.73,No,5
+2024-12,Latin America,Cardiovascular (Rx),15349,37.97,582801.53,11447.18,No,4
+2024-12,Middle East & Africa,Cardiovascular (Rx),13461,38.66,520402.26,9160.07,Yes,6
+2024-12,North America,Cardiovascular (Rx),41928,37.4,1568107.2,37820.08,Yes,2
+2024-12,Asia Pacific,Cold & Flu Relief,57416,8.57,492055.12,13786.76,No,2
+2024-12,Europe,Cold & Flu Relief,67630,8.94,604612.2,15742.97,No,4
+2024-12,Latin America,Cold & Flu Relief,37351,8.73,326074.23,10373.29,No,2
+2024-12,Middle East & Africa,Cold & Flu Relief,24061,8.39,201871.79,7266.98,No,5
+2024-12,North America,Cold & Flu Relief,88987,8.38,745711.06,14690.57,No,5
+2024-12,Asia Pacific,Diabetes Care,18508,46.37,858215.96,19993.27,No,5
+2024-12,Europe,Diabetes Care,24351,45.48,1107483.48,25852.14,No,3
+2024-12,Latin America,Diabetes Care,10931,45.73,499874.63,11085.34,No,3
+2024-12,Middle East & Africa,Diabetes Care,9364,46.01,430837.64,8764.98,No,3
+2024-12,North America,Diabetes Care,25619,45.56,1167201.64,20297.9,No,6
+2024-12,Asia Pacific,Pain Relief (OTC),54005,5.98,322949.9,16315.59,No,4
+2024-12,Europe,Pain Relief (OTC),60739,6.09,369900.51,15357.37,No,4
+2024-12,Latin America,Pain Relief (OTC),28532,6.16,175757.12,4595.85,No,2
+2024-12,Middle East & Africa,Pain Relief (OTC),23257,6.23,144891.11,9623.44,No,4
+2024-12,North America,Pain Relief (OTC),79135,5.87,464522.45,15041.58,No,6
+2025-01,Asia Pacific,Allergy Relief,33073,11.31,374055.63,49561.85,Yes,4
+2025-01,Europe,Allergy Relief,35906,10.95,393170.7,10938.9,No,6
+2025-01,Latin America,Allergy Relief,18376,11.29,207465.04,5721.52,No,6
+2025-01,Middle East & Africa,Allergy Relief,12318,11.29,139070.22,8537.51,No,4
+2025-01,North America,Allergy Relief,38002,11.25,427522.5,31273.33,No,4
+2025-01,Asia Pacific,Antibiotics (Rx),29010,24.18,701461.8,41661.6,Yes,5
+2025-01,Europe,Antibiotics (Rx),30656,24.95,764867.2,22321.8,No,4
+2025-01,Latin America,Antibiotics (Rx),15410,24.29,374308.9,10999.37,No,3
+2025-01,Middle East & Africa,Antibiotics (Rx),10170,24.76,251809.2,5707.74,No,4
+2025-01,North America,Antibiotics (Rx),39609,24.5,970420.5,19759.92,No,4
+2025-01,Asia Pacific,Cardiovascular (Rx),25808,38.86,1002898.88,10729.29,No,6
+2025-01,Europe,Cardiovascular (Rx),32572,38.44,1252067.68,23831.55,No,3
+2025-01,Latin America,Cardiovascular (Rx),16948,38.78,657243.44,12006.98,No,5
+2025-01,Middle East & Africa,Cardiovascular (Rx),12609,38.74,488472.66,13163.16,Yes,3
+2025-01,North America,Cardiovascular (Rx),38627,38.92,1503362.84,18844.53,No,3
+2025-01,Asia Pacific,Cold & Flu Relief,81084,8.39,680294.76,22089.19,Yes,4
+2025-01,Europe,Cold & Flu Relief,71328,8.69,619840.32,20865.36,No,3
+2025-01,Latin America,Cold & Flu Relief,36151,8.9,321743.9,7222.61,No,2
+2025-01,Middle East & Africa,Cold & Flu Relief,27362,8.56,234218.72,8736.89,No,5
+2025-01,North America,Cold & Flu Relief,118370,8.66,1025084.2,67002.82,Yes,3
+2025-01,Asia Pacific,Diabetes Care,19348,43.93,849957.64,13570.66,No,3
+2025-01,Europe,Diabetes Care,24473,45.16,1105200.68,21721.08,No,5
+2025-01,Latin America,Diabetes Care,11807,43.71,516083.97,11249.91,No,6
+2025-01,Middle East & Africa,Diabetes Care,7774,45.44,353250.56,5470.63,No,5
+2025-01,North America,Diabetes Care,25597,45.97,1176694.09,33050.14,No,4
+2025-01,Asia Pacific,Pain Relief (OTC),49995,5.95,297470.25,10175.29,No,2
+2025-01,Europe,Pain Relief (OTC),67324,5.88,395865.12,10906.03,No,6
+2025-01,Latin America,Pain Relief (OTC),29823,5.99,178639.77,10887.21,No,6
+2025-01,Middle East & Africa,Pain Relief (OTC),23168,6.43,148970.24,7225.11,No,2
+2025-01,North America,Pain Relief (OTC),78283,6.14,480657.62,32508.31,No,5
+2025-02,Asia Pacific,Allergy Relief,39812,10.84,431562.08,19613.88,No,3
+2025-02,Europe,Allergy Relief,41948,11.16,468139.68,11885.89,No,4
+2025-02,Latin America,Allergy Relief,25203,11.25,283533.75,34008.07,Yes,3
+2025-02,Middle East & Africa,Allergy Relief,15818,11.06,174947.08,4336.73,No,5
+2025-02,North America,Allergy Relief,60603,11.34,687238.02,30445.39,No,3
+2025-02,Asia Pacific,Antibiotics (Rx),21823,23.81,519605.63,11261.97,No,6
+2025-02,Europe,Antibiotics (Rx),28610,24.06,688356.6,22524.53,No,4
+2025-02,Latin America,Antibiotics (Rx),13208,24.47,323199.76,9860.57,No,5
+2025-02,Middle East & Africa,Antibiotics (Rx),9768,25.04,244590.72,8143.74,No,4
+2025-02,North America,Antibiotics (Rx),35344,24.76,875117.44,26635.97,No,5
+2025-02,Asia Pacific,Cardiovascular (Rx),27120,38.56,1045747.2,14744.22,No,6
+2025-02,Europe,Cardiovascular (Rx),33383,38.71,1292255.93,26276.59,No,3
+2025-02,Latin America,Cardiovascular (Rx),15006,39.73,596188.38,7184.22,No,4
+2025-02,Middle East & Africa,Cardiovascular (Rx),11682,38.4,448588.8,7569.76,No,5
+2025-02,North America,Cardiovascular (Rx),37965,38.58,1464689.7,25105.29,No,5
+2025-02,Asia Pacific,Cold & Flu Relief,64550,8.55,551902.5,9820.06,No,3
+2025-02,Europe,Cold & Flu Relief,72032,8.71,627398.72,16628.14,No,4
+2025-02,Latin America,Cold & Flu Relief,32316,8.93,288581.88,7540.44,No,4
+2025-02,Middle East & Africa,Cold & Flu Relief,27821,8.6,239260.6,6920.12,No,3
+2025-02,North America,Cold & Flu Relief,85849,8.41,721990.09,27306.38,No,5
+2025-02,Asia Pacific,Diabetes Care,19745,44.42,877072.9,20198.74,No,2
+2025-02,Europe,Diabetes Care,22606,47.26,1068359.56,22952.38,No,4
+2025-02,Latin America,Diabetes Care,10773,44.78,482414.94,6430.47,No,4
+2025-02,Middle East & Africa,Diabetes Care,7444,46.43,345624.92,5065.82,No,5
+2025-02,North America,Diabetes Care,27102,45.16,1223926.32,14145.38,No,6
+2025-02,Asia Pacific,Pain Relief (OTC),55811,5.76,321471.36,23003.83,No,5
+2025-02,Europe,Pain Relief (OTC),61878,5.94,367555.32,10450.45,No,3
+2025-02,Latin America,Pain Relief (OTC),30088,6.09,183235.92,11206.76,No,6
+2025-02,Middle East & Africa,Pain Relief (OTC),24197,6.07,146875.79,13689.28,Yes,5
+2025-02,North America,Pain Relief (OTC),77809,6.15,478525.35,21682.78,No,2
+2025-03,Asia Pacific,Allergy Relief,45255,11.53,521790.15,9138.3,No,5
+2025-03,Europe,Allergy Relief,49261,11.32,557634.52,16268.39,No,4
+2025-03,Latin America,Allergy Relief,28796,11.23,323379.08,18491.32,Yes,4
+2025-03,Middle East & Africa,Allergy Relief,19782,11.1,219580.2,9757.45,No,4
+2025-03,North America,Allergy Relief,62624,11.42,715166.08,19209.9,No,3
+2025-03,Asia Pacific,Antibiotics (Rx),24021,23.78,571219.38,20771.87,No,4
+2025-03,Europe,Antibiotics (Rx),24872,24.81,617074.32,14713.73,No,5
+2025-03,Latin America,Antibiotics (Rx),11687,24.99,292058.13,13261.11,No,4
+2025-03,Middle East & Africa,Antibiotics (Rx),10688,24.76,264634.88,17675.24,Yes,2
+2025-03,North America,Antibiotics (Rx),32016,24.77,793036.32,23357.72,No,3
+2025-03,Asia Pacific,Cardiovascular (Rx),28267,38.25,1081212.75,22820.88,No,3
+2025-03,Europe,Cardiovascular (Rx),31424,37.92,1191598.08,18493.65,No,3
+2025-03,Latin America,Cardiovascular (Rx),16243,37.9,615609.7,13020.5,No,5
+2025-03,Middle East & Africa,Cardiovascular (Rx),11019,37.94,418060.86,3616.1,No,4
+2025-03,North America,Cardiovascular (Rx),34127,37.67,1285564.09,17453.87,No,3
+2025-03,Asia Pacific,Cold & Flu Relief,61963,8.68,537838.84,37687.88,Yes,3
+2025-03,Europe,Cold & Flu Relief,65958,8.76,577792.08,17727.13,No,4
+2025-03,Latin America,Cold & Flu Relief,33940,8.22,278986.8,19141.47,Yes,4
+2025-03,Middle East & Africa,Cold & Flu Relief,27772,8.37,232451.64,16986.73,Yes,5
+2025-03,North America,Cold & Flu Relief,77669,8.48,658633.12,29339.82,No,4
+2025-03,Asia Pacific,Diabetes Care,18755,45.64,855978.2,15690.47,No,4
+2025-03,Europe,Diabetes Care,22178,47.15,1045692.7,10872.53,No,5
+2025-03,Latin America,Diabetes Care,12868,45.69,587938.92,28556.93,Yes,4
+2025-03,Middle East & Africa,Diabetes Care,8868,46.8,415022.4,8200.04,Yes,6
+2025-03,North America,Diabetes Care,27557,43.52,1199280.64,30085.3,No,4
+2025-03,Asia Pacific,Pain Relief (OTC),58513,6.06,354588.78,31631.33,Yes,4
+2025-03,Europe,Pain Relief (OTC),61316,5.98,366669.68,10442.3,No,4
+2025-03,Latin America,Pain Relief (OTC),31741,5.99,190128.59,5907.14,No,5
+2025-03,Middle East & Africa,Pain Relief (OTC),23509,5.83,137057.47,3219.09,No,6
+2025-03,North America,Pain Relief (OTC),90162,6.24,562610.88,27699.94,No,6
+2025-04,Asia Pacific,Allergy Relief,44773,11.35,508173.55,8118.71,No,2
+2025-04,Europe,Allergy Relief,57042,11.4,650278.8,14872.9,No,4
+2025-04,Latin America,Allergy Relief,25171,11.15,280656.65,4466.41,No,3
+2025-04,Middle East & Africa,Allergy Relief,20087,10.85,217943.95,6759.13,No,4
+2025-04,North America,Allergy Relief,56960,11.33,645356.8,33150.51,No,2
+2025-04,Asia Pacific,Antibiotics (Rx),20252,24.63,498806.76,20141.22,No,3
+2025-04,Europe,Antibiotics (Rx),25024,24.04,601576.96,25746.1,No,4
+2025-04,Latin America,Antibiotics (Rx),11393,24.25,276280.25,11677.16,No,4
+2025-04,Middle East & Africa,Antibiotics (Rx),8329,24.15,201145.35,9185.66,Yes,3
+2025-04,North America,Antibiotics (Rx),30741,24.18,743317.38,32917.39,No,3
+2025-04,Asia Pacific,Cardiovascular (Rx),25336,38.02,963274.72,18726.37,No,3
+2025-04,Europe,Cardiovascular (Rx),31229,38.89,1214495.81,21903.68,No,5
+2025-04,Latin America,Cardiovascular (Rx),15423,38.84,599029.32,7694.77,No,4
+2025-04,Middle East & Africa,Cardiovascular (Rx),11211,37.82,424000.02,7243.33,No,6
+2025-04,North America,Cardiovascular (Rx),39275,39.68,1558432.0,35981.16,Yes,3
+2025-04,Asia Pacific,Cold & Flu Relief,43142,8.32,358941.44,17128.26,No,3
+2025-04,Europe,Cold & Flu Relief,46699,8.67,404880.33,22706.77,No,5
+2025-04,Latin America,Cold & Flu Relief,26031,8.68,225949.08,5578.98,No,3
+2025-04,Middle East & Africa,Cold & Flu Relief,17066,8.42,143695.72,8490.9,No,4
+2025-04,North America,Cold & Flu Relief,62359,8.55,533169.45,11827.39,No,2
+2025-04,Asia Pacific,Diabetes Care,24134,46.06,1111612.04,28050.33,Yes,5
+2025-04,Europe,Diabetes Care,22783,44.7,1018400.1,22510.09,No,4
+2025-04,Latin America,Diabetes Care,11523,46.42,534897.66,12697.2,No,4
+2025-04,Middle East & Africa,Diabetes Care,8002,45.92,367451.84,6255.93,No,3
+2025-04,North America,Diabetes Care,28563,44.92,1283049.96,24968.3,No,4
+2025-04,Asia Pacific,Pain Relief (OTC),54176,6.17,334265.92,19512.6,No,6
+2025-04,Europe,Pain Relief (OTC),57585,6.14,353571.9,23155.21,No,2
+2025-04,Latin America,Pain Relief (OTC),32947,6.03,198670.41,6767.15,No,3
+2025-04,Middle East & Africa,Pain Relief (OTC),22619,6.2,140237.8,7102.48,No,2
+2025-04,North America,Pain Relief (OTC),73427,6.14,450841.78,12902.5,No,6
+2025-05,Asia Pacific,Allergy Relief,44827,11.11,498027.97,19529.62,Yes,6
+2025-05,Europe,Allergy Relief,51931,11.11,576953.41,25796.87,No,4
+2025-05,Latin America,Allergy Relief,28017,10.82,303143.94,13332.57,No,2
+2025-05,Middle East & Africa,Allergy Relief,16339,10.89,177931.71,5303.09,No,6
+2025-05,North America,Allergy Relief,62110,11.06,686936.6,24271.45,No,2
+2025-05,Asia Pacific,Antibiotics (Rx),19911,24.36,485031.96,11683.55,No,5
+2025-05,Europe,Antibiotics (Rx),20565,25.01,514330.65,37427.26,Yes,4
+2025-05,Latin America,Antibiotics (Rx),11461,24.64,282399.04,21257.98,Yes,4
+2025-05,Middle East & Africa,Antibiotics (Rx),6932,24.49,169764.68,5444.15,No,4
+2025-05,North America,Antibiotics (Rx),25734,25.22,649011.48,26694.97,No,4
+2025-05,Asia Pacific,Cardiovascular (Rx),28182,39.32,1108116.24,10101.31,No,4
+2025-05,Europe,Cardiovascular (Rx),30021,38.9,1167816.9,12073.67,No,6
+2025-05,Latin America,Cardiovascular (Rx),13982,38.56,539145.92,13126.53,No,3
+2025-05,Middle East & Africa,Cardiovascular (Rx),11738,39.35,461890.3,3399.98,No,5
+2025-05,North America,Cardiovascular (Rx),39196,38.82,1521588.72,14316.79,No,4
+2025-05,Asia Pacific,Cold & Flu Relief,32240,8.54,275329.6,10856.06,No,4
+2025-05,Europe,Cold & Flu Relief,35851,8.62,309035.62,22810.79,No,5
+2025-05,Latin America,Cold & Flu Relief,16446,8.32,136830.72,9640.88,No,6
+2025-05,Middle East & Africa,Cold & Flu Relief,11332,8.57,97115.24,6676.56,No,3
+2025-05,North America,Cold & Flu Relief,41589,8.63,358913.07,14230.71,No,2
+2025-05,Asia Pacific,Diabetes Care,21381,44.6,953592.6,19516.5,Yes,6
+2025-05,Europe,Diabetes Care,23219,45.89,1065519.91,13733.54,No,4
+2025-05,Latin America,Diabetes Care,11680,44.71,522212.8,9918.92,No,3
+2025-05,Middle East & Africa,Diabetes Care,8161,45.12,368224.32,6657.6,No,4
+2025-05,North America,Diabetes Care,26952,45.62,1229550.24,12398.76,No,4
+2025-05,Asia Pacific,Pain Relief (OTC),56925,6.3,358627.5,10796.35,No,3
+2025-05,Europe,Pain Relief (OTC),75811,6.15,466237.65,36582.76,Yes,2
+2025-05,Latin America,Pain Relief (OTC),31230,6.09,190190.7,6197.77,No,4
+2025-05,Middle East & Africa,Pain Relief (OTC),23595,6.18,145817.1,4143.07,No,3
+2025-05,North America,Pain Relief (OTC),75735,6.23,471829.05,12366.96,No,3
+2025-06,Asia Pacific,Allergy Relief,41941,11.23,470997.43,19771.31,No,6
+2025-06,Europe,Allergy Relief,43318,11.25,487327.5,24557.29,No,5
+2025-06,Latin America,Allergy Relief,23310,11.13,259440.3,12120.19,No,3
+2025-06,Middle East & Africa,Allergy Relief,17419,11.31,197008.89,6158.05,No,4
+2025-06,North America,Allergy Relief,52007,11.08,576237.56,13652.31,No,3
+2025-06,Asia Pacific,Antibiotics (Rx),15882,24.6,390697.2,15580.91,No,2
+2025-06,Europe,Antibiotics (Rx),20477,24.13,494110.01,24153.88,No,4
+2025-06,Latin America,Antibiotics (Rx),7947,25.76,204714.72,7283.36,No,3
+2025-06,Middle East & Africa,Antibiotics (Rx),6759,24.01,162283.59,8208.75,No,3
+2025-06,North America,Antibiotics (Rx),22650,24.18,547677.0,41150.62,Yes,6
+2025-06,Asia Pacific,Cardiovascular (Rx),28472,39.06,1112116.32,9871.59,No,2
+2025-06,Europe,Cardiovascular (Rx),27513,38.11,1048520.43,26190.98,No,4
+2025-06,Latin America,Cardiovascular (Rx),15601,40.28,628408.28,13447.11,No,2
+2025-06,Middle East & Africa,Cardiovascular (Rx),9972,38.77,386614.44,9413.15,No,4
+2025-06,North America,Cardiovascular (Rx),38401,38.95,1495718.95,19334.2,No,5
+2025-06,Asia Pacific,Cold & Flu Relief,25221,8.75,220683.75,19190.1,No,5
+2025-06,Europe,Cold & Flu Relief,25427,8.85,225028.95,17525.95,No,6
+2025-06,Latin America,Cold & Flu Relief,10444,8.55,89296.2,12334.36,No,5
+2025-06,Middle East & Africa,Cold & Flu Relief,9713,8.45,82074.85,8607.59,No,4
+2025-06,North America,Cold & Flu Relief,34715,8.71,302367.65,20600.88,No,3
+2025-06,Asia Pacific,Diabetes Care,17079,46.21,789220.59,20510.39,No,4
+2025-06,Europe,Diabetes Care,23517,46.9,1102947.3,17152.95,No,6
+2025-06,Latin America,Diabetes Care,11815,46.8,552942.0,8271.65,No,4
+2025-06,Middle East & Africa,Diabetes Care,8633,45.11,389434.63,16494.76,Yes,4
+2025-06,North America,Diabetes Care,27993,47.2,1321269.6,26607.16,No,4
+2025-06,Asia Pacific,Pain Relief (OTC),53181,6.09,323872.29,10078.43,No,4
+2025-06,Europe,Pain Relief (OTC),64885,6.12,397096.2,15696.39,No,5
+2025-06,Latin America,Pain Relief (OTC),28390,6.05,171759.5,12455.32,No,5
+2025-06,Middle East & Africa,Pain Relief (OTC),23913,6.08,145391.04,7753.57,No,4
+2025-06,North America,Pain Relief (OTC),72744,5.83,424097.52,29596.73,No,3
+2025-07,Asia Pacific,Allergy Relief,26944,11.11,299347.84,20744.29,No,3
+2025-07,Europe,Allergy Relief,39272,11.6,455555.2,11790.78,No,5
+2025-07,Latin America,Allergy Relief,17107,11.28,192966.96,13242.2,No,3
+2025-07,Middle East & Africa,Allergy Relief,12887,10.95,141112.65,6847.0,No,3
+2025-07,North America,Allergy Relief,47664,11.15,531453.6,60589.63,Yes,3
+2025-07,Asia Pacific,Antibiotics (Rx),16835,23.7,398989.5,10214.11,No,6
+2025-07,Europe,Antibiotics (Rx),17501,24.78,433674.78,13618.23,No,4
+2025-07,Latin America,Antibiotics (Rx),8582,24.62,211288.84,5174.41,No,5
+2025-07,Middle East & Africa,Antibiotics (Rx),6832,24.49,167315.68,7984.48,No,4
+2025-07,North America,Antibiotics (Rx),22695,23.84,541048.8,22410.36,No,3
+2025-07,Asia Pacific,Cardiovascular (Rx),27292,37.73,1029727.16,15297.07,No,5
+2025-07,Europe,Cardiovascular (Rx),34051,37.67,1282701.17,43994.99,Yes,5
+2025-07,Latin America,Cardiovascular (Rx),18314,39.11,716260.54,21283.03,Yes,3
+2025-07,Middle East & Africa,Cardiovascular (Rx),11967,39.17,468747.39,5842.58,No,4
+2025-07,North America,Cardiovascular (Rx),37781,37.8,1428121.8,29578.24,No,5
+2025-07,Asia Pacific,Cold & Flu Relief,23757,8.78,208586.46,45150.68,Yes,5
+2025-07,Europe,Cold & Flu Relief,22933,8.4,192637.2,17059.01,No,2
+2025-07,Latin America,Cold & Flu Relief,11377,8.64,98297.28,6863.63,No,6
+2025-07,Middle East & Africa,Cold & Flu Relief,7901,8.46,66842.46,5930.89,No,4
+2025-07,North America,Cold & Flu Relief,28299,8.37,236862.63,32388.18,No,6
+2025-07,Asia Pacific,Diabetes Care,22029,45.57,1003861.53,36793.34,Yes,4
+2025-07,Europe,Diabetes Care,22831,46.09,1052280.79,16708.93,No,4
+2025-07,Latin America,Diabetes Care,12797,45.58,583287.26,8952.82,No,6
+2025-07,Middle East & Africa,Diabetes Care,7688,46.11,354493.68,3352.88,No,4
+2025-07,North America,Diabetes Care,28701,46.16,1324838.16,33376.2,No,3
+2025-07,Asia Pacific,Pain Relief (OTC),52519,6.15,322991.85,40001.78,Yes,3
+2025-07,Europe,Pain Relief (OTC),58205,6.06,352722.3,12377.96,No,3
+2025-07,Latin America,Pain Relief (OTC),35672,6.28,224020.16,13695.34,Yes,5
+2025-07,Middle East & Africa,Pain Relief (OTC),24078,6.07,146153.46,3845.48,No,4
+2025-07,North America,Pain Relief (OTC),88435,6.25,552718.75,20325.61,No,3
+2025-08,Asia Pacific,Allergy Relief,24153,11.15,269305.95,8054.81,No,3
+2025-08,Europe,Allergy Relief,30502,11.37,346807.74,11980.53,No,4
+2025-08,Latin America,Allergy Relief,12830,11.76,150880.8,9186.68,No,3
+2025-08,Middle East & Africa,Allergy Relief,9353,10.92,102134.76,8991.65,No,5
+2025-08,North America,Allergy Relief,35067,11.36,398361.12,19054.06,No,2
+2025-08,Asia Pacific,Antibiotics (Rx),16060,23.85,383031.0,7751.99,No,3
+2025-08,Europe,Antibiotics (Rx),20363,24.61,501133.43,40003.5,Yes,4
+2025-08,Latin America,Antibiotics (Rx),9123,24.38,222418.74,7946.65,No,4
+2025-08,Middle East & Africa,Antibiotics (Rx),6931,23.79,164888.49,8666.63,No,4
+2025-08,North America,Antibiotics (Rx),23563,24.67,581299.21,49692.1,Yes,2
+2025-08,Asia Pacific,Cardiovascular (Rx),25687,37.34,959152.58,9789.06,No,4
+2025-08,Europe,Cardiovascular (Rx),31488,37.72,1187727.36,26392.48,No,3
+2025-08,Latin America,Cardiovascular (Rx),13496,38.39,518111.44,6449.49,No,2
+2025-08,Middle East & Africa,Cardiovascular (Rx),10910,39.74,433563.4,5773.56,No,5
+2025-08,North America,Cardiovascular (Rx),37845,39.04,1477468.8,13314.33,No,2
+2025-08,Asia Pacific,Cold & Flu Relief,19747,8.7,171798.9,10395.14,No,5
+2025-08,Europe,Cold & Flu Relief,25317,8.77,222030.09,19429.55,No,3
+2025-08,Latin America,Cold & Flu Relief,13416,8.85,118731.6,12115.12,No,4
+2025-08,Middle East & Africa,Cold & Flu Relief,9689,8.55,82840.95,4575.15,No,2
+2025-08,North America,Cold & Flu Relief,34121,8.64,294805.44,30679.27,No,4
+2025-08,Asia Pacific,Diabetes Care,20182,45.61,920501.02,23103.37,No,3
+2025-08,Europe,Diabetes Care,21592,44.0,950048.0,13204.87,No,5
+2025-08,Latin America,Diabetes Care,10504,47.17,495473.68,11666.12,No,4
+2025-08,Middle East & Africa,Diabetes Care,7765,46.06,357655.9,3230.66,No,4
+2025-08,North America,Diabetes Care,29784,46.74,1392104.16,26075.01,No,5
+2025-08,Asia Pacific,Pain Relief (OTC),51512,6.01,309587.12,14094.78,No,6
+2025-08,Europe,Pain Relief (OTC),60186,6.18,371949.48,20059.17,No,4
+2025-08,Latin America,Pain Relief (OTC),38301,6.23,238615.23,24292.97,Yes,3
+2025-08,Middle East & Africa,Pain Relief (OTC),22886,6.03,138002.58,8643.43,No,3
+2025-08,North America,Pain Relief (OTC),72758,6.1,443823.8,18084.6,No,4
+2025-09,Asia Pacific,Allergy Relief,19159,11.35,217454.65,13182.53,No,3
+2025-09,Europe,Allergy Relief,21186,11.06,234317.16,9316.47,No,3
+2025-09,Latin America,Allergy Relief,9297,11.04,102638.88,10157.0,No,4
+2025-09,Middle East & Africa,Allergy Relief,7432,11.57,85988.24,9217.51,No,2
+2025-09,North America,Allergy Relief,30917,11.4,352453.8,73982.15,Yes,4
+2025-09,Asia Pacific,Antibiotics (Rx),17505,25.14,440075.7,21439.57,No,5
+2025-09,Europe,Antibiotics (Rx),19989,24.72,494128.08,23537.8,No,6
+2025-09,Latin America,Antibiotics (Rx),10717,25.46,272854.82,9497.5,No,4
+2025-09,Middle East & Africa,Antibiotics (Rx),7584,24.71,187400.64,3239.77,No,3
+2025-09,North America,Antibiotics (Rx),26886,24.79,666503.94,32584.12,No,4
+2025-09,Asia Pacific,Cardiovascular (Rx),27661,39.78,1100354.58,21862.11,No,6
+2025-09,Europe,Cardiovascular (Rx),31436,37.79,1187966.44,25985.31,No,3
+2025-09,Latin America,Cardiovascular (Rx),16600,38.89,645574.0,9242.5,No,3
+2025-09,Middle East & Africa,Cardiovascular (Rx),12489,39.5,493315.5,5815.63,No,3
+2025-09,North America,Cardiovascular (Rx),36559,38.5,1407521.5,21534.19,No,4
+2025-09,Asia Pacific,Cold & Flu Relief,29370,8.72,256106.4,17087.38,No,2
+2025-09,Europe,Cold & Flu Relief,41692,8.88,370224.96,36492.29,Yes,6
+2025-09,Latin America,Cold & Flu Relief,18105,8.39,151900.95,13138.09,No,5
+2025-09,Middle East & Africa,Cold & Flu Relief,13649,8.83,120520.67,4823.56,No,3
+2025-09,North America,Cold & Flu Relief,48776,8.51,415083.76,34308.95,Yes,2
+2025-09,Asia Pacific,Diabetes Care,19775,44.11,872275.25,19019.28,No,5
+2025-09,Europe,Diabetes Care,24364,45.85,1117089.4,24159.86,No,4
+2025-09,Latin America,Diabetes Care,11947,45.0,537615.0,12780.61,No,4
+2025-09,Middle East & Africa,Diabetes Care,8384,45.69,383064.96,8435.66,No,5
+2025-09,North America,Diabetes Care,27361,47.42,1297458.62,29785.99,No,6
+2025-09,Asia Pacific,Pain Relief (OTC),50445,6.17,311245.65,9996.96,No,6
+2025-09,Europe,Pain Relief (OTC),64524,5.94,383272.56,15539.2,No,4
+2025-09,Latin America,Pain Relief (OTC),31686,5.96,188848.56,9413.48,No,5
+2025-09,Middle East & Africa,Pain Relief (OTC),24153,6.23,150473.19,3253.61,No,3
+2025-09,North America,Pain Relief (OTC),79318,6.15,487805.7,32190.05,No,3
+2025-10,Asia Pacific,Allergy Relief,16099,11.09,178537.91,21913.41,No,4
+2025-10,Europe,Allergy Relief,17408,10.94,190443.52,25081.77,No,2
+2025-10,Latin America,Allergy Relief,9456,11.77,111297.12,10627.05,No,6
+2025-10,Middle East & Africa,Allergy Relief,6444,10.96,70626.24,8476.81,No,4
+2025-10,North America,Allergy Relief,20360,11.07,225385.2,12288.87,No,5
+2025-10,Asia Pacific,Antibiotics (Rx),20396,24.42,498070.32,52448.5,Yes,3
+2025-10,Europe,Antibiotics (Rx),26353,25.48,671474.44,21500.38,No,5
+2025-10,Latin America,Antibiotics (Rx),12421,25.09,311642.89,11034.81,Yes,3
+2025-10,Middle East & Africa,Antibiotics (Rx),9582,23.81,228147.42,8634.57,Yes,4
+2025-10,North America,Antibiotics (Rx),28432,24.7,702270.4,25081.79,No,5
+2025-10,Asia Pacific,Cardiovascular (Rx),27640,38.66,1068562.4,16919.03,No,3
+2025-10,Europe,Cardiovascular (Rx),29375,39.02,1146212.5,11542.71,No,3
+2025-10,Latin America,Cardiovascular (Rx),16671,39.52,658837.92,7296.88,No,4
+2025-10,Middle East & Africa,Cardiovascular (Rx),13029,38.79,505394.91,16542.62,Yes,3
+2025-10,North America,Cardiovascular (Rx),40931,39.07,1599174.17,27990.83,No,5
+2025-10,Asia Pacific,Cold & Flu Relief,45346,8.35,378639.1,18100.64,No,3
+2025-10,Europe,Cold & Flu Relief,50060,8.67,434020.2,16146.97,No,5
+2025-10,Latin America,Cold & Flu Relief,24139,8.58,207112.62,5601.32,No,5
+2025-10,Middle East & Africa,Cold & Flu Relief,18569,8.71,161735.99,4927.09,No,4
+2025-10,North America,Cold & Flu Relief,58001,8.72,505768.72,19079.91,No,4
+2025-10,Asia Pacific,Diabetes Care,23470,46.29,1086426.3,35449.48,Yes,6
+2025-10,Europe,Diabetes Care,24426,45.44,1109917.44,19162.18,No,5
+2025-10,Latin America,Diabetes Care,11100,46.12,511932.0,4924.48,No,3
+2025-10,Middle East & Africa,Diabetes Care,9364,47.31,443010.84,4146.45,No,4
+2025-10,North America,Diabetes Care,31189,45.21,1410054.69,66833.71,Yes,5
+2025-10,Asia Pacific,Pain Relief (OTC),57261,6.2,355018.2,18651.28,No,6
+2025-10,Europe,Pain Relief (OTC),74092,6.01,445292.92,34810.56,Yes,4
+2025-10,Latin America,Pain Relief (OTC),30515,6.2,189193.0,13399.24,No,5
+2025-10,Middle East & Africa,Pain Relief (OTC),23436,6.18,144834.48,9915.42,No,4
+2025-10,North America,Pain Relief (OTC),97421,6.15,599139.15,63577.68,Yes,4
+2025-11,Asia Pacific,Allergy Relief,17683,11.43,202116.69,9488.53,No,4
+2025-11,Europe,Allergy Relief,19715,11.26,221990.9,15898.87,No,3
+2025-11,Latin America,Allergy Relief,11629,11.64,135361.56,10141.34,No,4
+2025-11,Middle East & Africa,Allergy Relief,7803,10.96,85520.88,3541.45,No,5
+2025-11,North America,Allergy Relief,22361,11.36,254020.96,13660.71,No,3
+2025-11,Asia Pacific,Antibiotics (Rx),21063,24.87,523836.81,10383.44,No,4
+2025-11,Europe,Antibiotics (Rx),30038,24.49,735630.62,36739.17,Yes,4
+2025-11,Latin America,Antibiotics (Rx),13655,24.47,334137.85,9595.05,No,5
+2025-11,Middle East & Africa,Antibiotics (Rx),10139,25.26,256111.14,5653.99,No,6
+2025-11,North America,Antibiotics (Rx),35653,24.41,870289.73,13619.77,No,4
+2025-11,Asia Pacific,Cardiovascular (Rx),29417,39.43,1159912.31,17862.86,No,3
+2025-11,Europe,Cardiovascular (Rx),38669,38.64,1494170.16,40696.01,Yes,6
+2025-11,Latin America,Cardiovascular (Rx),14946,37.78,564659.88,9482.68,No,5
+2025-11,Middle East & Africa,Cardiovascular (Rx),11545,39.56,456720.2,4685.26,No,4
+2025-11,North America,Cardiovascular (Rx),39168,39.94,1564369.92,33391.1,No,3
+2025-11,Asia Pacific,Cold & Flu Relief,54109,8.6,465337.4,20823.37,No,5
+2025-11,Europe,Cold & Flu Relief,61071,8.72,532539.12,12738.71,No,4
+2025-11,Latin America,Cold & Flu Relief,33194,8.8,292107.2,4894.53,No,5
+2025-11,Middle East & Africa,Cold & Flu Relief,23876,8.54,203901.04,6376.26,No,4
+2025-11,North America,Cold & Flu Relief,76869,8.46,650311.74,23078.06,No,3
+2025-11,Asia Pacific,Diabetes Care,20786,46.9,974863.4,20258.17,No,5
+2025-11,Europe,Diabetes Care,23696,45.67,1082196.32,27246.03,No,2
+2025-11,Latin America,Diabetes Care,12461,44.83,558626.63,12748.68,No,6
+2025-11,Middle East & Africa,Diabetes Care,8832,45.53,402120.96,5818.85,No,4
+2025-11,North America,Diabetes Care,29338,45.29,1328718.02,23517.33,No,3
+2025-11,Asia Pacific,Pain Relief (OTC),61477,6.04,371321.08,22228.77,No,3
+2025-11,Europe,Pain Relief (OTC),65671,6.07,398622.97,14305.64,No,2
+2025-11,Latin America,Pain Relief (OTC),29467,6.03,177686.01,6069.27,No,6
+2025-11,Middle East & Africa,Pain Relief (OTC),20703,6.02,124632.06,9605.72,No,6
+2025-11,North America,Pain Relief (OTC),72886,6.05,440960.3,11590.09,No,3
+2025-12,Asia Pacific,Allergy Relief,23792,11.04,262663.68,13368.98,No,2
+2025-12,Europe,Allergy Relief,26853,10.97,294577.41,15192.05,No,3
+2025-12,Latin America,Allergy Relief,12286,11.14,136866.04,9415.4,No,3
+2025-12,Middle East & Africa,Allergy Relief,9206,11.12,102370.72,6932.78,No,4
+2025-12,North America,Allergy Relief,31595,11.41,360498.95,11995.76,No,4
+2025-12,Asia Pacific,Antibiotics (Rx),23559,24.98,588503.82,17155.66,No,4
+2025-12,Europe,Antibiotics (Rx),31296,25.2,788659.2,20489.94,No,3
+2025-12,Latin America,Antibiotics (Rx),14130,25.17,355652.1,8828.7,No,5
+2025-12,Middle East & Africa,Antibiotics (Rx),10569,23.76,251119.44,6060.93,No,5
+2025-12,North America,Antibiotics (Rx),37650,24.39,918283.5,19894.71,No,3
+2025-12,Asia Pacific,Cardiovascular (Rx),26707,38.13,1018337.91,22046.87,No,6
+2025-12,Europe,Cardiovascular (Rx),33058,38.46,1271410.68,13708.96,No,4
+2025-12,Latin America,Cardiovascular (Rx),15533,38.61,599729.13,12803.98,No,3
+2025-12,Middle East & Africa,Cardiovascular (Rx),10955,39.11,428450.05,3302.88,No,6
+2025-12,North America,Cardiovascular (Rx),37432,37.91,1419047.12,18721.44,No,6
+2025-12,Asia Pacific,Cold & Flu Relief,66250,8.37,554512.5,19206.97,No,6
+2025-12,Europe,Cold & Flu Relief,64769,8.67,561547.23,27478.65,No,2
+2025-12,Latin America,Cold & Flu Relief,37270,8.52,317540.4,13519.3,No,3
+2025-12,Middle East & Africa,Cold & Flu Relief,26942,9.06,244094.52,4567.82,No,4
+2025-12,North America,Cold & Flu Relief,84900,8.78,745422.0,15218.06,No,4
+2025-12,Asia Pacific,Diabetes Care,22587,45.61,1030193.07,19824.05,Yes,5
+2025-12,Europe,Diabetes Care,21307,45.11,961158.77,24687.48,No,6
+2025-12,Latin America,Diabetes Care,11437,46.17,528046.29,8510.65,No,6
+2025-12,Middle East & Africa,Diabetes Care,8343,47.47,396042.21,9546.48,No,4
+2025-12,North America,Diabetes Care,31451,45.92,1444229.92,14591.38,No,6
+2025-12,Asia Pacific,Pain Relief (OTC),52521,6.08,319327.68,22543.19,No,6
+2025-12,Europe,Pain Relief (OTC),62494,6.16,384963.04,22045.6,No,6
+2025-12,Latin America,Pain Relief (OTC),36649,6.22,227956.78,18046.28,Yes,5
+2025-12,Middle East & Africa,Pain Relief (OTC),24221,6.17,149443.57,7163.89,No,5
+2025-12,North America,Pain Relief (OTC),81415,6.04,491746.6,22648.03,No,5
